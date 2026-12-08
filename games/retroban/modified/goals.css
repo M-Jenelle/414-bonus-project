@@ -1,0 +1,3 @@
+.tile.goal:not(.crate):not(.player) {
+  box-shadow: inset 0 0 0 2px #151515, inset 0 0 0 4px #ffd166;
+}
