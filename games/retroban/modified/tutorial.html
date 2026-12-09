@@ -1,0 +1,19 @@
+        <dialog id="splash-screen" aria-labelledby="retroban-welcome">
+            <div data-tutorial-page="welcome">
+                <h2 id="retroban-welcome">Welcome to Retroban!</h2>
+                <p><button type="button" data-tutorial-next="goal">Click to start</button></p>
+            </div>
+            <div data-tutorial-page="goal" hidden>
+                <h2 id="retroban-goal">Get every box onto a goal</h2>
+                <p>Use the arrow keys to walk. Step toward a box to push it one square.</p>
+                <p>Push one box at a time. Cover every goal to finish the level.</p>
+                <p><button type="button" data-tutorial-next="walls">Next</button></p>
+            </div>
+            <div data-tutorial-page="walls" hidden>
+                <h2 id="retroban-walls">Watch the walls</h2>
+                <p>A push needs an empty square beyond the box. A wall or another box in that square blocks the push.</p>
+                <p>You can push a box along a wall when the next square is free. A box pushed into a corner can get stuck because you can’t pull it back.</p>
+                <p><button type="button" data-tutorial-play>Play</button></p>
+            </div>
+        </dialog>
+

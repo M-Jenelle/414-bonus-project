@@ -1,0 +1,23 @@
+.tube:focus-visible {
+  outline: none;
+}
+
+.tube:focus-visible::after {
+  content: "▾";
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  width: 20px;
+  border-radius: 4px;
+  background: #10293b;
+  color: #c2f5ff;
+  font: bold 18px/20px system-ui, sans-serif;
+  text-align: center;
+  pointer-events: none;
+}
+
+.keyboard-tip {
+  max-width: 26rem;
+  padding: 0 10px;
+  font-size: 14px;
+}

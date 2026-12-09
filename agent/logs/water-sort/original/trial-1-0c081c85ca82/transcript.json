@@ -1,0 +1,357 @@
+{
+  "game": "water-sort",
+  "version": "original",
+  "trial": "Trial 1",
+  "attempt": "0c081c85ca82",
+  "pilot": false,
+  "status": "completed",
+  "seed": 2268790092,
+  "route": "/revised/games/water-sort/a/water-sort/?seed=2268790092",
+  "upstream_revision": "b718ed3c2b92aea243023a7cd07668481584027f",
+  "model_requested": "gpt-6-luna",
+  "build_revision": "69ae0417c1f0e16b05a0424cdca31939f7c876b22065bffedf3c1366f9c8b013",
+  "runner_revision": "f43340a070a34566309cec1748b9ff16ebdcf54ab2e7c156ba7da588c53f11bc",
+  "reasoning_effort": "low",
+  "viewport": {
+    "width": 960,
+    "height": 900
+  },
+  "browser_version": "153.0.8010.53",
+  "started_at_utc": "2026-12-09T04:39:00.016017+00:00",
+  "steps": [
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Water Sort. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nTry your first pour using the arrow keys and Space. Then use either the mouse or the keyboard. Up, Down, Left, and Right press arrow keys. Space presses Space. Numbers 1 through 5 click tubes from left to right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nStop at 20 tube activations, puzzle completion, or if you get stuck. Count each tube click or Space press, including blocked attempts. Arrow navigation does not count.\n\nInputs used 0 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\n",
+      "images": [
+        "instructions.jpg",
+        "step-01.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Right",
+          "Space",
+          "Right",
+          "Space"
+        ],
+        "observation": "The level 1 board shows five tubes: the first three contain yellow, blue, and red layers, and the last two are empty. I’m using the arrow keys and Space to try selecting a tube and pouring.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_05a1449c3d4c0824016b18db64c5f487d08cb9b7f3bac1b41e",
+      "usage": {
+        "input_tokens": 2447,
+        "input_tokens_details": {
+          "cache_write_tokens": 2444,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 2444
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 338,
+        "output_tokens_details": {
+          "reasoning_tokens": 263
+        },
+        "total_tokens": 2785
+      },
+      "performed": [
+        "Right",
+        "Space",
+        "Right",
+        "Space"
+      ],
+      "inputs": 2,
+      "navigation": 2
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Water Sort. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nTry your first pour using the arrow keys and Space. Then use either the mouse or the keyboard. Up, Down, Left, and Right press arrow keys. Space presses Space. Numbers 1 through 5 click tubes from left to right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nStop at 20 tube activations, puzzle completion, or if you get stuck. Count each tube click or Space press, including blocked attempts. Arrow navigation does not count.\n\nInputs used 2 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The level 1 board shows five tubes: the first three contain yellow, blue, and red layers, and the last two are empty. I’m using the arrow keys and Space to try selecting a tube and pouring. | Inputs then sent: Right, Space, Right, Space",
+      "images": [
+        "step-02.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "3",
+          "2"
+        ],
+        "observation": "The board is unchanged after the arrow-and-Space attempts: Moves is still 0. I’m selecting tube 3 and then tube 2 to try pouring the matching red layer.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0b6bdf2c71e4a5d2016b18db68aa7087d0be763423741791bc",
+      "usage": {
+        "input_tokens": 1460,
+        "input_tokens_details": {
+          "cache_write_tokens": 1457,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1457
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 203,
+        "output_tokens_details": {
+          "reasoning_tokens": 139
+        },
+        "total_tokens": 1663
+      },
+      "performed": [
+        "3",
+        "2"
+      ],
+      "inputs": 2,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Water Sort. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nTry your first pour using the arrow keys and Space. Then use either the mouse or the keyboard. Up, Down, Left, and Right press arrow keys. Space presses Space. Numbers 1 through 5 click tubes from left to right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nStop at 20 tube activations, puzzle completion, or if you get stuck. Count each tube click or Space press, including blocked attempts. Arrow navigation does not count.\n\nInputs used 4 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The level 1 board shows five tubes: the first three contain yellow, blue, and red layers, and the last two are empty. I’m using the arrow keys and Space to try selecting a tube and pouring. | Inputs then sent: Right, Space, Right, Space\nObserved: The board is unchanged after the arrow-and-Space attempts: Moves is still 0. I’m selecting tube 3 and then tube 2 to try pouring the matching red layer. | Inputs then sent: 3, 2",
+      "images": [
+        "step-03.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "3",
+          "4"
+        ],
+        "observation": "The board is unchanged and Moves still reads 0 after selecting tubes 3 and 2. Tube 3 has red on top, and tube 4 is empty; I’ll try pouring from 3 into 4.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0c48425aeeb5df23016b18db6b363487d09b3addff91f82012",
+      "usage": {
+        "input_tokens": 1510,
+        "input_tokens_details": {
+          "cache_write_tokens": 1507,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1507
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 297,
+        "output_tokens_details": {
+          "reasoning_tokens": 225
+        },
+        "total_tokens": 1807
+      },
+      "performed": [
+        "3",
+        "4"
+      ],
+      "inputs": 2,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Water Sort. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nTry your first pour using the arrow keys and Space. Then use either the mouse or the keyboard. Up, Down, Left, and Right press arrow keys. Space presses Space. Numbers 1 through 5 click tubes from left to right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nStop at 20 tube activations, puzzle completion, or if you get stuck. Count each tube click or Space press, including blocked attempts. Arrow navigation does not count.\n\nInputs used 6 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The level 1 board shows five tubes: the first three contain yellow, blue, and red layers, and the last two are empty. I’m using the arrow keys and Space to try selecting a tube and pouring. | Inputs then sent: Right, Space, Right, Space\nObserved: The board is unchanged after the arrow-and-Space attempts: Moves is still 0. I’m selecting tube 3 and then tube 2 to try pouring the matching red layer. | Inputs then sent: 3, 2\nObserved: The board is unchanged and Moves still reads 0 after selecting tubes 3 and 2. Tube 3 has red on top, and tube 4 is empty; I’ll try pouring from 3 into 4. | Inputs then sent: 3, 4",
+      "images": [
+        "step-04.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "2",
+          "4",
+          "2",
+          "5"
+        ],
+        "observation": "Moves shows 1. Tube 4 now contains red, matching the red on top of tube 2; I’ll pour that red over, then move the newly exposed blue into the empty tube 5.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_022b4fb08dbcc4b2016b18db6e9b4c87d284d5625e1a29b0ce",
+      "usage": {
+        "input_tokens": 1568,
+        "input_tokens_details": {
+          "cache_write_tokens": 1565,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1565
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 199,
+        "output_tokens_details": {
+          "reasoning_tokens": 126
+        },
+        "total_tokens": 1767
+      },
+      "performed": [
+        "2",
+        "4",
+        "2",
+        "5"
+      ],
+      "inputs": 4,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Water Sort. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nTry your first pour using the arrow keys and Space. Then use either the mouse or the keyboard. Up, Down, Left, and Right press arrow keys. Space presses Space. Numbers 1 through 5 click tubes from left to right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nStop at 20 tube activations, puzzle completion, or if you get stuck. Count each tube click or Space press, including blocked attempts. Arrow navigation does not count.\n\nInputs used 10 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The level 1 board shows five tubes: the first three contain yellow, blue, and red layers, and the last two are empty. I’m using the arrow keys and Space to try selecting a tube and pouring. | Inputs then sent: Right, Space, Right, Space\nObserved: The board is unchanged after the arrow-and-Space attempts: Moves is still 0. I’m selecting tube 3 and then tube 2 to try pouring the matching red layer. | Inputs then sent: 3, 2\nObserved: The board is unchanged and Moves still reads 0 after selecting tubes 3 and 2. Tube 3 has red on top, and tube 4 is empty; I’ll try pouring from 3 into 4. | Inputs then sent: 3, 4\nObserved: Moves shows 1. Tube 4 now contains red, matching the red on top of tube 2; I’ll pour that red over, then move the newly exposed blue into the empty tube 5. | Inputs then sent: 2, 4, 2, 5",
+      "images": [
+        "step-05.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "3",
+          "5",
+          "1",
+          "2"
+        ],
+        "observation": "Tube 3’s top blue is poured into tube 5, joining its blue. Tube 1’s top yellow is poured into the empty tube 2. Moves increases from 3 to 5; the remaining mixed tubes are not yet sorted.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_034e4bb619c5155b016b18db71907c87d0aa237e22da3c4cb6",
+      "usage": {
+        "input_tokens": 1629,
+        "input_tokens_details": {
+          "cache_write_tokens": 1626,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1626
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 347,
+        "output_tokens_details": {
+          "reasoning_tokens": 266
+        },
+        "total_tokens": 1976
+      },
+      "performed": [
+        "3",
+        "5",
+        "1",
+        "2"
+      ],
+      "inputs": 4,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Water Sort. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nTry your first pour using the arrow keys and Space. Then use either the mouse or the keyboard. Up, Down, Left, and Right press arrow keys. Space presses Space. Numbers 1 through 5 click tubes from left to right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nStop at 20 tube activations, puzzle completion, or if you get stuck. Count each tube click or Space press, including blocked attempts. Arrow navigation does not count.\n\nInputs used 14 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The level 1 board shows five tubes: the first three contain yellow, blue, and red layers, and the last two are empty. I’m using the arrow keys and Space to try selecting a tube and pouring. | Inputs then sent: Right, Space, Right, Space\nObserved: The board is unchanged after the arrow-and-Space attempts: Moves is still 0. I’m selecting tube 3 and then tube 2 to try pouring the matching red layer. | Inputs then sent: 3, 2\nObserved: The board is unchanged and Moves still reads 0 after selecting tubes 3 and 2. Tube 3 has red on top, and tube 4 is empty; I’ll try pouring from 3 into 4. | Inputs then sent: 3, 4\nObserved: Moves shows 1. Tube 4 now contains red, matching the red on top of tube 2; I’ll pour that red over, then move the newly exposed blue into the empty tube 5. | Inputs then sent: 2, 4, 2, 5\nObserved: Tube 3’s top blue is poured into tube 5, joining its blue. Tube 1’s top yellow is poured into the empty tube 2. Moves increases from 3 to 5; the remaining mixed tubes are not yet sorted. | Inputs then sent: 3, 5, 1, 2",
+      "images": [
+        "step-06.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "1",
+          "5",
+          "1",
+          "4"
+        ],
+        "observation": "Tube 1 has blue over red; tubes 2 and 3 contain yellow, while tube 4 is red and tube 5 is blue. I’m pouring the blue onto tube 5, then the red onto tube 4.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_00650d77ac9e2093016b18db7554d887d1974100e573411ee0",
+      "usage": {
+        "input_tokens": 1698,
+        "input_tokens_details": {
+          "cache_write_tokens": 1695,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1695
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 283,
+        "output_tokens_details": {
+          "reasoning_tokens": 204
+        },
+        "total_tokens": 1981
+      },
+      "performed": [
+        "1",
+        "5",
+        "1",
+        "4"
+      ],
+      "inputs": 4,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Water Sort. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nTry your first pour using the arrow keys and Space. Then use either the mouse or the keyboard. Up, Down, Left, and Right press arrow keys. Space presses Space. Numbers 1 through 5 click tubes from left to right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nStop at 20 tube activations, puzzle completion, or if you get stuck. Count each tube click or Space press, including blocked attempts. Arrow navigation does not count.\n\nInputs used 18 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The level 1 board shows five tubes: the first three contain yellow, blue, and red layers, and the last two are empty. I’m using the arrow keys and Space to try selecting a tube and pouring. | Inputs then sent: Right, Space, Right, Space\nObserved: The board is unchanged after the arrow-and-Space attempts: Moves is still 0. I’m selecting tube 3 and then tube 2 to try pouring the matching red layer. | Inputs then sent: 3, 2\nObserved: The board is unchanged and Moves still reads 0 after selecting tubes 3 and 2. Tube 3 has red on top, and tube 4 is empty; I’ll try pouring from 3 into 4. | Inputs then sent: 3, 4\nObserved: Moves shows 1. Tube 4 now contains red, matching the red on top of tube 2; I’ll pour that red over, then move the newly exposed blue into the empty tube 5. | Inputs then sent: 2, 4, 2, 5\nObserved: Tube 3’s top blue is poured into tube 5, joining its blue. Tube 1’s top yellow is poured into the empty tube 2. Moves increases from 3 to 5; the remaining mixed tubes are not yet sorted. | Inputs then sent: 3, 5, 1, 2\nObserved: Tube 1 has blue over red; tubes 2 and 3 contain yellow, while tube 4 is red and tube 5 is blue. I’m pouring the blue onto tube 5, then the red onto tube 4. | Inputs then sent: 1, 5, 1, 4",
+      "images": [
+        "step-07.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "2",
+          "3"
+        ],
+        "observation": "Tube 2 contains yellow and tube 3 has room for it. I select tube 2, then tube 3 to combine the yellow layers.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_08586beb8f5162a8016b18db78b63087d088deaeb6e6ac90e1",
+      "usage": {
+        "input_tokens": 1765,
+        "input_tokens_details": {
+          "cache_write_tokens": 1762,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1762
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 191,
+        "output_tokens_details": {
+          "reasoning_tokens": 134
+        },
+        "total_tokens": 1956
+      },
+      "performed": [
+        "2",
+        "3"
+      ],
+      "inputs": 2,
+      "navigation": 0
+    }
+  ],
+  "rating_response": {
+    "prompt": "You are an independent player in a study of browser games. You are playing one session of Water Sort. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nTry your first pour using the arrow keys and Space. Then use either the mouse or the keyboard. Up, Down, Left, and Right press arrow keys. Space presses Space. Numbers 1 through 5 click tubes from left to right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nStop at 20 tube activations, puzzle completion, or if you get stuck. Count each tube click or Space press, including blocked attempts. Arrow navigation does not count.\n\nPlay is over after 20 inputs. Stop reason: input limit. Describe two concrete actions and what happened on screen. Rate the session using three whole numbers. Briefly give one functionality pro and one functionality con or say none observed. Describe only effects supported by the screenshots and action history. If multiple images are included, the last one is the final screen.\nHow engaging was this session? Rate from 1 (held little attention) to 10 (held attention throughout).\nHow well did the game function during play? Rate from 1 (very hard to operate) to 10 (worked clearly and reliably).\nIf you had more time now, how willing would you be to keep playing? Rate from 1 (would stop) to 10 (would definitely continue).\n\nObserved: The level 1 board shows five tubes: the first three contain yellow, blue, and red layers, and the last two are empty. I’m using the arrow keys and Space to try selecting a tube and pouring. | Inputs then sent: Right, Space, Right, Space\nObserved: The board is unchanged after the arrow-and-Space attempts: Moves is still 0. I’m selecting tube 3 and then tube 2 to try pouring the matching red layer. | Inputs then sent: 3, 2\nObserved: The board is unchanged and Moves still reads 0 after selecting tubes 3 and 2. Tube 3 has red on top, and tube 4 is empty; I’ll try pouring from 3 into 4. | Inputs then sent: 3, 4\nObserved: Moves shows 1. Tube 4 now contains red, matching the red on top of tube 2; I’ll pour that red over, then move the newly exposed blue into the empty tube 5. | Inputs then sent: 2, 4, 2, 5\nObserved: Tube 3’s top blue is poured into tube 5, joining its blue. Tube 1’s top yellow is poured into the empty tube 2. Moves increases from 3 to 5; the remaining mixed tubes are not yet sorted. | Inputs then sent: 3, 5, 1, 2\nObserved: Tube 1 has blue over red; tubes 2 and 3 contain yellow, while tube 4 is red and tube 5 is blue. I’m pouring the blue onto tube 5, then the red onto tube 4. | Inputs then sent: 1, 5, 1, 4\nObserved: Tube 2 contains yellow and tube 3 has room for it. I select tube 2, then tube 3 to combine the yellow layers. | Inputs then sent: 2, 3",
+    "images": [
+      "final.jpg"
+    ],
+    "answer": {
+      "engagement": 8,
+      "functionality": 7,
+      "willingness": 8,
+      "functionality_pro": "Selecting tubes with number keys reliably produced pours; the board showed move progress and the level-clear screen.",
+      "functionality_con": "The initial Right/Space attempts left the board unchanged and Moves at 0.",
+      "play_examples": [
+        "Pressed Right and Space; the board stayed unchanged and Moves remained 0.",
+        "Selected tube 3, then tube 4; red moved into tube 4 and Moves increased to 1. The puzzle was later cleared in 8 moves."
+      ]
+    },
+    "model": "gpt-6-luna",
+    "response_id": "resp_032bba0e8e7ac58f016b18db7b038087d0a93de79210bb4be1",
+    "usage": {
+      "input_tokens": 1885,
+      "input_tokens_details": {
+        "cache_write_tokens": 1882,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1882
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 259,
+      "output_tokens_details": {
+        "reasoning_tokens": 134
+      },
+      "total_tokens": 2144
+    }
+  },
+  "inputs": 20,
+  "navigation_inputs": 2,
+  "successful_swaps": null,
+  "stop": "input limit",
+  "score_row": {
+    "game": "water-sort",
+    "version": "original",
+    "trial": "Trial 1",
+    "engagement": 8,
+    "functionality": 7,
+    "willingness": 8,
+    "functionality_pro": "Selecting tubes with number keys reliably produced pours; the board showed move progress and the level-clear screen.",
+    "functionality_con": "The initial Right/Space attempts left the board unchanged and Moves at 0.",
+    "total": 23,
+    "evidence_path": "agent/logs/water-sort/original/trial-1-0c081c85ca82/transcript.json"
+  }
+}

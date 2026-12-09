@@ -1,0 +1,488 @@
+{
+  "game": "2048",
+  "version": "modified",
+  "trial": "Trial 1",
+  "attempt": "2732aff703d2",
+  "pilot": false,
+  "status": "completed",
+  "seed": 3396760388,
+  "route": "/revised/games/2048/b/?seed=3396760388",
+  "upstream_revision": "d5623620faa81a7f11dc92fa1dca235a64e96063",
+  "model_requested": "gpt-6-luna",
+  "build_revision": "69ae0417c1f0e16b05a0424cdca31939f7c876b22065bffedf3c1366f9c8b013",
+  "runner_revision": "f43340a070a34566309cec1748b9ff16ebdcf54ab2e7c156ba7da588c53f11bc",
+  "reasoning_effort": "low",
+  "viewport": {
+    "width": 960,
+    "height": 900
+  },
+  "browser_version": "153.0.8010.53",
+  "started_at_utc": "2026-12-09T04:39:50.390290+00:00",
+  "steps": [
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nInputs used 0 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\n",
+      "images": [
+        "step-01.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Left"
+        ],
+        "observation": "The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0a5d6db2bae1d064016b18db97495087d0b7814536700f04f3",
+      "usage": {
+        "input_tokens": 1343,
+        "input_tokens_details": {
+          "cache_write_tokens": 1340,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1340
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 187,
+        "output_tokens_details": {
+          "reasoning_tokens": 118
+        },
+        "total_tokens": 1530
+      },
+      "performed": [
+        "Left"
+      ],
+      "inputs": 1,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nInputs used 1 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side. | Inputs then sent: Left",
+      "images": [
+        "step-02.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Up",
+          "Left",
+          "Down",
+          "Left"
+        ],
+        "observation": "After the first Left move, the board shows 2s in the top-left, third-row left, and third-row right cells. I’ll keep moving to combine tiles.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_071d0a678306832b016b18db99471487d187537d81f4a1bd59",
+      "usage": {
+        "input_tokens": 1395,
+        "input_tokens_details": {
+          "cache_write_tokens": 1392,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1392
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 209,
+        "output_tokens_details": {
+          "reasoning_tokens": 143
+        },
+        "total_tokens": 1604
+      },
+      "performed": [
+        "Up",
+        "Left",
+        "Down",
+        "Left"
+      ],
+      "inputs": 4,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nInputs used 5 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side. | Inputs then sent: Left\nObserved: After the first Left move, the board shows 2s in the top-left, third-row left, and third-row right cells. I’ll keep moving to combine tiles. | Inputs then sent: Up, Left, Down, Left",
+      "images": [
+        "step-03.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Right"
+        ],
+        "observation": "The board shows 2 in the top-left, 4 in the third-row left, and 2, 4, 2 across the bottom row. I’m moving right to shift the tiles across the board.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_05453df2ec99400b016b18db9c2cec87d0b5d00b63656f43ae",
+      "usage": {
+        "input_tokens": 1445,
+        "input_tokens_details": {
+          "cache_write_tokens": 1442,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1442
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 308,
+        "output_tokens_details": {
+          "reasoning_tokens": 239
+        },
+        "total_tokens": 1753
+      },
+      "performed": [
+        "Right"
+      ],
+      "inputs": 1,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nInputs used 6 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side. | Inputs then sent: Left\nObserved: After the first Left move, the board shows 2s in the top-left, third-row left, and third-row right cells. I’ll keep moving to combine tiles. | Inputs then sent: Up, Left, Down, Left\nObserved: The board shows 2 in the top-left, 4 in the third-row left, and 2, 4, 2 across the bottom row. I’m moving right to shift the tiles across the board. | Inputs then sent: Right",
+      "images": [
+        "step-04.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Up"
+        ],
+        "observation": "The board has a 2 at the top-right, a 2 and 4 in the third row, and a 2, 4, 2 across the bottom row. I’m moving up to combine the two 2s in the second column.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0a1d8f1ae48ab78c016b18db9f274087d1959f4d4be510b440",
+      "usage": {
+        "input_tokens": 1498,
+        "input_tokens_details": {
+          "cache_write_tokens": 1495,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1495
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 227,
+        "output_tokens_details": {
+          "reasoning_tokens": 149
+        },
+        "total_tokens": 1725
+      },
+      "performed": [
+        "Up"
+      ],
+      "inputs": 1,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nInputs used 7 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side. | Inputs then sent: Left\nObserved: After the first Left move, the board shows 2s in the top-left, third-row left, and third-row right cells. I’ll keep moving to combine tiles. | Inputs then sent: Up, Left, Down, Left\nObserved: The board shows 2 in the top-left, 4 in the third-row left, and 2, 4, 2 across the bottom row. I’m moving right to shift the tiles across the board. | Inputs then sent: Right\nObserved: The board has a 2 at the top-right, a 2 and 4 in the third row, and a 2, 4, 2 across the bottom row. I’m moving up to combine the two 2s in the second column. | Inputs then sent: Up",
+      "images": [
+        "step-05.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Left",
+          "Down",
+          "Left"
+        ],
+        "observation": "The board currently has 4s adjacent in the top row, with a 2 at the top-right, a 4 and 2 in the rightmost column below, and a 2 in the bottom-left. I’m moving left to merge the 4s, then continuing with down and left.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_08dcd9c81e066736016b18dba150c887d0b8f40b70ae183a73",
+      "usage": {
+        "input_tokens": 1560,
+        "input_tokens_details": {
+          "cache_write_tokens": 1557,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1557
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 182,
+        "output_tokens_details": {
+          "reasoning_tokens": 91
+        },
+        "total_tokens": 1742
+      },
+      "performed": [
+        "Left",
+        "Down",
+        "Left"
+      ],
+      "inputs": 3,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nInputs used 10 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side. | Inputs then sent: Left\nObserved: After the first Left move, the board shows 2s in the top-left, third-row left, and third-row right cells. I’ll keep moving to combine tiles. | Inputs then sent: Up, Left, Down, Left\nObserved: The board shows 2 in the top-left, 4 in the third-row left, and 2, 4, 2 across the bottom row. I’m moving right to shift the tiles across the board. | Inputs then sent: Right\nObserved: The board has a 2 at the top-right, a 2 and 4 in the third row, and a 2, 4, 2 across the bottom row. I’m moving up to combine the two 2s in the second column. | Inputs then sent: Up\nObserved: The board currently has 4s adjacent in the top row, with a 2 at the top-right, a 4 and 2 in the rightmost column below, and a 2 in the bottom-left. I’m moving left to merge the 4s, then continuing with down and left. | Inputs then sent: Left, Down, Left",
+      "images": [
+        "step-06.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Left"
+        ],
+        "observation": "The board has 2, 8, 4, and 8 stacked down the left column, plus a 2 in the bottom-right corner. I’m moving left to bring that bottom 2 toward the other tiles.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0eb095c56f9415a8016b18dba3d60c87d2b28a5e3b307b11db",
+      "usage": {
+        "input_tokens": 1635,
+        "input_tokens_details": {
+          "cache_write_tokens": 1632,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1632
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 226,
+        "output_tokens_details": {
+          "reasoning_tokens": 155
+        },
+        "total_tokens": 1861
+      },
+      "performed": [
+        "Left"
+      ],
+      "inputs": 1,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nInputs used 11 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side. | Inputs then sent: Left\nObserved: After the first Left move, the board shows 2s in the top-left, third-row left, and third-row right cells. I’ll keep moving to combine tiles. | Inputs then sent: Up, Left, Down, Left\nObserved: The board shows 2 in the top-left, 4 in the third-row left, and 2, 4, 2 across the bottom row. I’m moving right to shift the tiles across the board. | Inputs then sent: Right\nObserved: The board has a 2 at the top-right, a 2 and 4 in the third row, and a 2, 4, 2 across the bottom row. I’m moving up to combine the two 2s in the second column. | Inputs then sent: Up\nObserved: The board currently has 4s adjacent in the top row, with a 2 at the top-right, a 4 and 2 in the rightmost column below, and a 2 in the bottom-left. I’m moving left to merge the 4s, then continuing with down and left. | Inputs then sent: Left, Down, Left\nObserved: The board has 2, 8, 4, and 8 stacked down the left column, plus a 2 in the bottom-right corner. I’m moving left to bring that bottom 2 toward the other tiles. | Inputs then sent: Left",
+      "images": [
+        "step-07.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Up"
+        ],
+        "observation": "The 4×4 board currently has two 2s in the top row, an 8 and a 4 in the first column, and an 8 and 2 in the bottom row. I’m moving up to bring the two 2s in the second column together.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0c98c4289c9371b0016b18dba618cc87d282901fcb2d83eec0",
+      "usage": {
+        "input_tokens": 1690,
+        "input_tokens_details": {
+          "cache_write_tokens": 1687,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1687
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 308,
+        "output_tokens_details": {
+          "reasoning_tokens": 225
+        },
+        "total_tokens": 1998
+      },
+      "performed": [
+        "Up"
+      ],
+      "inputs": 1,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nInputs used 12 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side. | Inputs then sent: Left\nObserved: After the first Left move, the board shows 2s in the top-left, third-row left, and third-row right cells. I’ll keep moving to combine tiles. | Inputs then sent: Up, Left, Down, Left\nObserved: The board shows 2 in the top-left, 4 in the third-row left, and 2, 4, 2 across the bottom row. I’m moving right to shift the tiles across the board. | Inputs then sent: Right\nObserved: The board has a 2 at the top-right, a 2 and 4 in the third row, and a 2, 4, 2 across the bottom row. I’m moving up to combine the two 2s in the second column. | Inputs then sent: Up\nObserved: The board currently has 4s adjacent in the top row, with a 2 at the top-right, a 4 and 2 in the rightmost column below, and a 2 in the bottom-left. I’m moving left to merge the 4s, then continuing with down and left. | Inputs then sent: Left, Down, Left\nObserved: The board has 2, 8, 4, and 8 stacked down the left column, plus a 2 in the bottom-right corner. I’m moving left to bring that bottom 2 toward the other tiles. | Inputs then sent: Left\nObserved: The 4×4 board currently has two 2s in the top row, an 8 and a 4 in the first column, and an 8 and 2 in the bottom row. I’m moving up to bring the two 2s in the second column together. | Inputs then sent: Up",
+      "images": [
+        "step-08.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Left",
+          "Down",
+          "Right",
+          "Up"
+        ],
+        "observation": "The board shows 2 and 4 in the top row, an 8 and 4 down the left column, and an 8 and 2 in the bottom row. I’m continuing to shift and combine tiles.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0d61812d7bae2792016b18dba8f97487d1bdb4904dd522f8c5",
+      "usage": {
+        "input_tokens": 1757,
+        "input_tokens_details": {
+          "cache_write_tokens": 1754,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1754
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 331,
+        "output_tokens_details": {
+          "reasoning_tokens": 255
+        },
+        "total_tokens": 2088
+      },
+      "performed": [
+        "Left",
+        "Down",
+        "Right",
+        "Up"
+      ],
+      "inputs": 4,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nInputs used 16 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side. | Inputs then sent: Left\nObserved: After the first Left move, the board shows 2s in the top-left, third-row left, and third-row right cells. I’ll keep moving to combine tiles. | Inputs then sent: Up, Left, Down, Left\nObserved: The board shows 2 in the top-left, 4 in the third-row left, and 2, 4, 2 across the bottom row. I’m moving right to shift the tiles across the board. | Inputs then sent: Right\nObserved: The board has a 2 at the top-right, a 2 and 4 in the third row, and a 2, 4, 2 across the bottom row. I’m moving up to combine the two 2s in the second column. | Inputs then sent: Up\nObserved: The board currently has 4s adjacent in the top row, with a 2 at the top-right, a 4 and 2 in the rightmost column below, and a 2 in the bottom-left. I’m moving left to merge the 4s, then continuing with down and left. | Inputs then sent: Left, Down, Left\nObserved: The board has 2, 8, 4, and 8 stacked down the left column, plus a 2 in the bottom-right corner. I’m moving left to bring that bottom 2 toward the other tiles. | Inputs then sent: Left\nObserved: The 4×4 board currently has two 2s in the top row, an 8 and a 4 in the first column, and an 8 and 2 in the bottom row. I’m moving up to bring the two 2s in the second column together. | Inputs then sent: Up\nObserved: The board shows 2 and 4 in the top row, an 8 and 4 down the left column, and an 8 and 2 in the bottom row. I’m continuing to shift and combine tiles. | Inputs then sent: Left, Down, Right, Up",
+      "images": [
+        "step-09.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Left",
+          "Down"
+        ],
+        "observation": "Left shifted the 2 and 16 toward the left in the top row and moved the 8 and 4 in the right column to the left edge; Down then packed tiles toward the bottom. A new tile appeared in an open cell. The game is still playable.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_05438c0bad47c3d3016b18dbac5b4c87d0b13a55eca2908087",
+      "usage": {
+        "input_tokens": 1817,
+        "input_tokens_details": {
+          "cache_write_tokens": 1814,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1814
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 345,
+        "output_tokens_details": {
+          "reasoning_tokens": 263
+        },
+        "total_tokens": 2162
+      },
+      "performed": [
+        "Left",
+        "Down"
+      ],
+      "inputs": 2,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nInputs used 18 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side. | Inputs then sent: Left\nObserved: After the first Left move, the board shows 2s in the top-left, third-row left, and third-row right cells. I’ll keep moving to combine tiles. | Inputs then sent: Up, Left, Down, Left\nObserved: The board shows 2 in the top-left, 4 in the third-row left, and 2, 4, 2 across the bottom row. I’m moving right to shift the tiles across the board. | Inputs then sent: Right\nObserved: The board has a 2 at the top-right, a 2 and 4 in the third row, and a 2, 4, 2 across the bottom row. I’m moving up to combine the two 2s in the second column. | Inputs then sent: Up\nObserved: The board currently has 4s adjacent in the top row, with a 2 at the top-right, a 4 and 2 in the rightmost column below, and a 2 in the bottom-left. I’m moving left to merge the 4s, then continuing with down and left. | Inputs then sent: Left, Down, Left\nObserved: The board has 2, 8, 4, and 8 stacked down the left column, plus a 2 in the bottom-right corner. I’m moving left to bring that bottom 2 toward the other tiles. | Inputs then sent: Left\nObserved: The 4×4 board currently has two 2s in the top row, an 8 and a 4 in the first column, and an 8 and 2 in the bottom row. I’m moving up to bring the two 2s in the second column together. | Inputs then sent: Up\nObserved: The board shows 2 and 4 in the top row, an 8 and 4 down the left column, and an 8 and 2 in the bottom row. I’m continuing to shift and combine tiles. | Inputs then sent: Left, Down, Right, Up\nObserved: Left shifted the 2 and 16 toward the left in the top row and moved the 8 and 4 in the right column to the left edge; Down then packed tiles toward the bottom. A new tile appeared in an open cell. The game is still playable. | Inputs then sent: Left, Down",
+      "images": [
+        "step-10.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Right"
+        ],
+        "observation": "The board has 2, 2 across the top-left; an 8 at the left of the second row; two 4s on the third row; and 2, 16, 2 across the bottom. I’ll move right to combine the third-row 4s.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_007638740450ca1f016b18dbaf8dcc87d2babe9e010bb4bba2",
+      "usage": {
+        "input_tokens": 1883,
+        "input_tokens_details": {
+          "cache_write_tokens": 1880,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1880
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 320,
+        "output_tokens_details": {
+          "reasoning_tokens": 236
+        },
+        "total_tokens": 2203
+      },
+      "performed": [
+        "Right"
+      ],
+      "inputs": 1,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nInputs used 19 of 20. Choose one to 1 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side. | Inputs then sent: Left\nObserved: After the first Left move, the board shows 2s in the top-left, third-row left, and third-row right cells. I’ll keep moving to combine tiles. | Inputs then sent: Up, Left, Down, Left\nObserved: The board shows 2 in the top-left, 4 in the third-row left, and 2, 4, 2 across the bottom row. I’m moving right to shift the tiles across the board. | Inputs then sent: Right\nObserved: The board has a 2 at the top-right, a 2 and 4 in the third row, and a 2, 4, 2 across the bottom row. I’m moving up to combine the two 2s in the second column. | Inputs then sent: Up\nObserved: The board currently has 4s adjacent in the top row, with a 2 at the top-right, a 4 and 2 in the rightmost column below, and a 2 in the bottom-left. I’m moving left to merge the 4s, then continuing with down and left. | Inputs then sent: Left, Down, Left\nObserved: The board has 2, 8, 4, and 8 stacked down the left column, plus a 2 in the bottom-right corner. I’m moving left to bring that bottom 2 toward the other tiles. | Inputs then sent: Left\nObserved: The 4×4 board currently has two 2s in the top row, an 8 and a 4 in the first column, and an 8 and 2 in the bottom row. I’m moving up to bring the two 2s in the second column together. | Inputs then sent: Up\nObserved: The board shows 2 and 4 in the top row, an 8 and 4 down the left column, and an 8 and 2 in the bottom row. I’m continuing to shift and combine tiles. | Inputs then sent: Left, Down, Right, Up\nObserved: Left shifted the 2 and 16 toward the left in the top row and moved the 8 and 4 in the right column to the left edge; Down then packed tiles toward the bottom. A new tile appeared in an open cell. The game is still playable. | Inputs then sent: Left, Down\nObserved: The board has 2, 2 across the top-left; an 8 at the left of the second row; two 4s on the third row; and 2, 16, 2 across the bottom. I’ll move right to combine the third-row 4s. | Inputs then sent: Right",
+      "images": [
+        "step-11.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Down"
+        ],
+        "observation": "The two 8 tiles in the rightmost column are aligned to merge when moved down, so I moved Down to combine them.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_078fe9b1496ba491016b18dbb29f1c87d08ecb92dc8596285b",
+      "usage": {
+        "input_tokens": 1951,
+        "input_tokens_details": {
+          "cache_write_tokens": 1948,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1948
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 261,
+        "output_tokens_details": {
+          "reasoning_tokens": 210
+        },
+        "total_tokens": 2212
+      },
+      "performed": [
+        "Down"
+      ],
+      "inputs": 1,
+      "navigation": 0
+    }
+  ],
+  "rating_response": {
+    "prompt": "You are an independent player in a study of browser games. You are playing one session of 2048. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nPress an arrow key to move using Up, Down, Left, or Right.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on the default 4×4 board or game over, whichever comes first.\n\nPlay is over after 20 inputs. Stop reason: input limit. Describe two concrete actions and what happened on screen. Rate the session using three whole numbers. Briefly give one functionality pro and one functionality con or say none observed. Describe only effects supported by the screenshots and action history. If multiple images are included, the last one is the final screen.\nHow engaging was this session? Rate from 1 (held little attention) to 10 (held attention throughout).\nHow well did the game function during play? Rate from 1 (very hard to operate) to 10 (worked clearly and reliably).\nIf you had more time now, how willing would you be to keep playing? Rate from 1 (would stop) to 10 (would definitely continue).\n\nObserved: The 4×4 board starts with two 2 tiles: one in the top row, second column, and one in the third row, third column. I’m moving left to bring tiles toward the left side. | Inputs then sent: Left\nObserved: After the first Left move, the board shows 2s in the top-left, third-row left, and third-row right cells. I’ll keep moving to combine tiles. | Inputs then sent: Up, Left, Down, Left\nObserved: The board shows 2 in the top-left, 4 in the third-row left, and 2, 4, 2 across the bottom row. I’m moving right to shift the tiles across the board. | Inputs then sent: Right\nObserved: The board has a 2 at the top-right, a 2 and 4 in the third row, and a 2, 4, 2 across the bottom row. I’m moving up to combine the two 2s in the second column. | Inputs then sent: Up\nObserved: The board currently has 4s adjacent in the top row, with a 2 at the top-right, a 4 and 2 in the rightmost column below, and a 2 in the bottom-left. I’m moving left to merge the 4s, then continuing with down and left. | Inputs then sent: Left, Down, Left\nObserved: The board has 2, 8, 4, and 8 stacked down the left column, plus a 2 in the bottom-right corner. I’m moving left to bring that bottom 2 toward the other tiles. | Inputs then sent: Left\nObserved: The 4×4 board currently has two 2s in the top row, an 8 and a 4 in the first column, and an 8 and 2 in the bottom row. I’m moving up to bring the two 2s in the second column together. | Inputs then sent: Up\nObserved: The board shows 2 and 4 in the top row, an 8 and 4 down the left column, and an 8 and 2 in the bottom row. I’m continuing to shift and combine tiles. | Inputs then sent: Left, Down, Right, Up\nObserved: Left shifted the 2 and 16 toward the left in the top row and moved the 8 and 4 in the right column to the left edge; Down then packed tiles toward the bottom. A new tile appeared in an open cell. The game is still playable. | Inputs then sent: Left, Down\nObserved: The board has 2, 2 across the top-left; an 8 at the left of the second row; two 4s on the third row; and 2, 16, 2 across the bottom. I’ll move right to combine the third-row 4s. | Inputs then sent: Right\nObserved: The two 8 tiles in the rightmost column are aligned to merge when moved down, so I moved Down to combine them. | Inputs then sent: Down",
+    "images": [
+      "final.jpg"
+    ],
+    "answer": {
+      "engagement": 6,
+      "functionality": 8,
+      "willingness": 7,
+      "functionality_pro": "Arrow-key moves shifted tiles and the board remained playable during the session.",
+      "functionality_con": "None observed.",
+      "play_examples": [
+        "After the first Left move, 2s appeared in the top-left and in both the left and right cells of the third row.",
+        "After the final Down input, the screenshot showed a 4 in the rightmost cell of the second row, and 2, 4, and 16 across the third row, with 2, 16, and 2 in the bottom row."
+      ]
+    },
+    "model": "gpt-6-luna",
+    "response_id": "resp_0354cbf401f4fe4d016b18dbb57dd887d0b95e944d38c135ef",
+    "usage": {
+      "input_tokens": 2075,
+      "input_tokens_details": {
+        "cache_write_tokens": 2072,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2072
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 497,
+      "output_tokens_details": {
+        "reasoning_tokens": 360
+      },
+      "total_tokens": 2572
+    }
+  },
+  "inputs": 20,
+  "navigation_inputs": 0,
+  "successful_swaps": null,
+  "stop": "input limit",
+  "score_row": {
+    "game": "2048",
+    "version": "modified",
+    "trial": "Trial 1",
+    "engagement": 6,
+    "functionality": 8,
+    "willingness": 7,
+    "functionality_pro": "Arrow-key moves shifted tiles and the board remained playable during the session.",
+    "functionality_con": "None observed.",
+    "total": 21,
+    "evidence_path": "agent/logs/2048/modified/trial-1-2732aff703d2/transcript.json"
+  }
+}

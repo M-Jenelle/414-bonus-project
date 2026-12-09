@@ -4,7 +4,7 @@ import argparse
 from urllib.parse import urlsplit
 
 from scripts.study import (
-    BASE_URL, GAMES, HUMAN_FIELDS, LABELS, ORIGINAL_FIRST, PARTICIPANTS,
+    BASE_URL, GAMES, HUMAN_FIELDS, HUMAN_SETUP, LABELS, ORIGINAL_FIRST, PARTICIPANTS,
     QUESTIONS, RATINGS, ROOT, append_row, board_seed, game_path, read_rows,
 )
 
@@ -55,6 +55,7 @@ def main():
             print("   Ratings saved")
             continue
         print(f"   {base_url}{route}")
+        print(f"   {HUMAN_SETUP[game]}")
         print(f"   {GAMES[game]['limit']}")
         if args.links:
             continue

@@ -1,0 +1,12 @@
+{
+  "game": "gem-match",
+  "version": "modified",
+  "trial": "Trial 2",
+  "attempt": "972d780a88fa",
+  "pilot": false,
+  "status": "failed",
+  "error": "The browser session stalled before writing a gameplay screenshot. The collector was restarted from saved evidence.",
+  "steps": [],
+  "build_revision": "69ae0417c1f0e16b05a0424cdca31939f7c876b22065bffedf3c1366f9c8b013",
+  "runner_revision": "f43340a070a34566309cec1748b9ff16ebdcf54ab2e7c156ba7da588c53f11bc"
+}

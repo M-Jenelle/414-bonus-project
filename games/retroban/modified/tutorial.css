@@ -1,0 +1,22 @@
+#splash-screen {
+  width: min(32rem, calc(100% - 2rem));
+}
+
+#splash-screen [data-tutorial-page] {
+  padding: 1.25rem;
+  font: 1.05rem/1.5 system-ui, sans-serif;
+}
+
+#splash-screen h2 {
+  margin: 0 0 0.75rem;
+  font-family: inherit;
+  font-size: 1.45rem;
+}
+
+#splash-screen [data-tutorial-page="welcome"] {
+  text-align: center;
+}
+
+#splash-screen p {
+  margin: 0.8rem 0 0;
+}

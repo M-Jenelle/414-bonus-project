@@ -2,6 +2,8 @@
 
 Can an AI playtester identify which version of a game six human participants rate more highly? The study compares four assigned games separately. Collect **48 human ratings records and at least 40 AI trial records**, with three scores in each record. The [assignment handout](BP_Instructions/Bonus_Project.docx) gives **December 11 at 5 p.m. Pacific** as the submission deadline.
 
+The [revision plan](docs/playtest-revision-plan.md) describes each design decision and the checks for the revised playtest.
+
 ## 1. Build and pilot all eight versions
 
 From the repository folder, activate the existing environment or create one with Python 3.12 or newer.
@@ -16,16 +18,16 @@ python -m scripts.prepare_games
 python -m scripts.pilot
 ```
 
-The pilot uses headless Chromium. On this Mac it detects Brave automatically. On a machine without Brave or Chrome, run `python -m playwright install chromium`. Set `PLAYTEST_BROWSER` in `.env` to select another Chromium executable. The pilot clicks or moves in both builds of each game. It saves screenshots in `.build/browser-pilot/`. It uses scripted actions and creates zero experiment ratings.
+The pilot uses headless Chromium. On this Mac it detects Brave automatically. On a machine without Brave or Chrome, run `python -m playwright install chromium`. Set `PLAYTEST_BROWSER` in `.env` to select another Chromium executable. The pilot checks both builds of each game and saves screenshots in `.build/browser-pilot/revised/`. The scripted pilot sits outside the scored experiment.
 
-The build command downloads pinned upstream archives on first use and reuses them afterward. The detailed [source manifest](games/sources.json) records exact commits, required files, and starting conditions. Playable copies, with upstream assets and license notices, go in `.build/site/games/`. The project source for each change is in its `games/<game>/modified/` folder.
+The build command downloads pinned upstream archives on first use and reuses them afterward. The detailed [source manifest](games/sources.json) records exact commits, required files, and starting conditions. Playable copies, with upstream assets and license notices, go in `.build/site/revised/games/`. The project source for each change is in its `games/<game>/modified/` folder.
 
 | Game | Upstream revision | Modification |
 | --- | --- | --- |
-| [Water Sort source](https://github.com/mashukui/web-games/tree/b718ed3c2b92aea243023a7cd07668481584027f/water-sort) | `b718ed3c2b92` | Add a gold outline to the selected tube. |
-| [Gem Match source](https://github.com/gamelabz/html5-game-match-3/tree/54013e77223fa7a2f426a1c08253382899630f0d) | `54013e77223f` | Enlarge the moves counter by 24%. This change is visible immediately in a short session. |
-| [2048 source](https://github.com/Hanazar-Games/2048-Original/tree/d5623620faa81a7f11dc92fa1dca235a64e96063) | `d5623620faa8` | Rewrite the tutorial paragraph with a merge example and a goal. |
-| [Retroban source](https://github.com/607011/Retroban/tree/4769498c5a939304983255149391743d5e8b68db) | `4769498c5a93` | Outline unoccupied goal squares in the default theme. |
+| [Water Sort source](https://github.com/mashukui/web-games/tree/b718ed3c2b92aea243023a7cd07668481584027f/water-sort) | `b718ed3c2b92` | Make keyboard navigation visible, add navigation between rows, and explain the arrow keys and Space on the opening card. |
+| [Gem Match source](https://github.com/gamelabz/html5-game-match-3/tree/54013e77223fa7a2f426a1c08253382899630f0d) | `54013e77223f` | Animate matching gems as they highlight and pop, surviving gems as they fall into gaps, and new gems as they fall in from above. |
+| [2048 source](https://github.com/Hanazar-Games/2048-Original/tree/d5623620faa81a7f11dc92fa1dca235a64e96063) | `d5623620faa8` | Outline every tile tied for the highest value currently on the board. |
+| [Retroban source](https://github.com/607011/Retroban/tree/4769498c5a939304983255149391743d5e8b68db) | `4769498c5a93` | Open a two-slide tutorial on the game objective, how to push boxes, and when walls block a push. |
 
 Both versions receive the same study setup. Each launch starts with fresh tab storage. Seeded random draws let each person start both versions of a game on the same board. The 2048 service worker is disabled in both builds to prevent shared cache files from crossing builds. Build A is original and build B is modified. Use the A/B labels when facilitating.
 
@@ -63,10 +65,10 @@ Read the same instructions each time.
 
 | Game | Facilitator setup and stopping point |
 | --- | --- |
-| Water Sort | Let the participant read the startup card, then start. Stop at 20 tube clicks or the clear screen. Count attempted pours. |
+| Water Sort | Let the participant read the startup card. Ask them to try their first pour with the arrow keys and Space. Then let them use either input method. Stop at 20 tube activations, puzzle completion, or if they get stuck. Count each Space press or tube click, including blocked attempts. Arrow navigation is outside this count. |
 | Gem Match | Start on the first board. Stop at 20 gem clicks or round end. Count attempted swaps. |
-| 2048 | Scroll to show the board and the instructions beneath it. Use the default 4×4 board. Stop at 20 arrow key taps or game over. |
-| Retroban | Use Novoban level 1 in the default theme. After the startup button, show the in-game help, then close it. Stop at 20 arrow key taps or the completion dialog. |
+| 2048 | Use the default 4×4 board. Stop at 20 arrow key taps or game over. |
+| Retroban | Use Novoban level 1 in the default theme. Let the participant follow any opening screens. Stop at 20 arrow key taps on the board or the completion dialog. |
 
 For both keypad games, count blocked inputs. If a player feels stuck and stops early, keep their ratings and record what happened. The collection script asks for engagement, functionality with pros and cons, and willingness to continue. Use the same 1–10 scale for everyone. Keep participant names out of rating comments.
 
@@ -80,7 +82,7 @@ python -m scripts.human P01 --base-url https://stats414-playtest-games-uq2iii.fu
 
 On a call, send the participant one printed link at a time. Ask them to play on a computer with a keyboard and collect their ratings before sending the next link. You can have them share their screen so you can count inputs. Use the facilitator script on your computer to save the ratings as usual.
 
-For participants playing on their own, send each person only the editable Word sheet for their ID in `private/playtest-sheets/`. It contains the eight links in order and a rating row for each play. Ask them to record ratings after each version and return the sheet after all eight. Enter the returned ratings with the facilitator script. Use the same rating questions and stopping rules for both formats.
+For participants playing on their own, send each person the Word sheet for their ID in `private/playtest-sheets/revised/`. The revised sheets use `/revised/games/` links and the updated play instructions. Ask participants to record ratings after each version and return the sheet after all eight. Enter the returned ratings with the facilitator script. Confirm which builds a participant used if you previously sent an older sheet.
 
 ```sh
 python -m scripts.make_sheets --base-url https://stats414-playtest-games-uq2iii.fun-mug-7725.chatgpt.site
@@ -95,18 +97,20 @@ Add a working `OPENAI_API_KEY` to your project `.env`. Ask the instructor about 
 The custom evaluator uses the OpenAI Responses API, `gpt-5.4-mini-2026-03-17` by default, low reasoning effort, and Playwright at 960×900. You can set `OPENAI_MODEL` before collecting if the course project provides a different vision model with structured outputs. Use the same model throughout. [OpenAI API setup](https://developers.openai.com/api/docs/quickstart) · [Default evaluator model](https://developers.openai.com/api/docs/models/gpt-5.4-mini)
 
 ```sh
-python -m agent.run --pilot water-sort --version modified
-python -m agent.run --collect --limit 2
-python -m agent.run --collect
+python -m agent.run --pilots --workers 4
+python -m agent.run --collect --limit 2 --workers 2
+python -m agent.run --collect --workers 3
 ```
 
-The first command runs a billable practice trial. Check that the screenshots show attempted gameplay and the final response gives all three ratings. The second command records the first two scored trials so you can review their evidence. The last command resumes until each version of each game has Trials 1–5. It skips completed rows. Use `--limit` to run a smaller batch. More trials can be collected with `--trials N` for N above five.
+The first command runs one billable practice trial for each build. Check gameplay screenshots and the final ratings before collecting. The second command records the first two scored trials so you can review their evidence. The last command resumes until each version of each game has Trials 1–5. Use `--limit` to run a smaller batch and `--trials N` for N above five.
 
-Each trial gets a fresh browser context and a new model history. The evaluator sees screenshots and its own current trial inputs. It has no access to the implementation conversation, source edits, human responses, or earlier trials. It decides which ordinary clicks or arrow keys to send through the browser. The trial uses the same input limits and three questions as the human sessions. Each scored AI trial has its own repeatable seed, independent of the other version. Screen images from the local game and the prompts go to the API. Participant records stay local.
+Each trial gets a fresh browser context and a new model history. The evaluator chooses clicks or key presses from screenshots and the actions in that trial. It sees the opening screens, both tutorial slides when present, and a sequence of timed screenshots after a successful Gem Match swap. Each scored trial has its own repeatable seed. Trial logs record hashes of the exact game package and evaluation code so a resumed run uses the same versions. Only game screenshots and study prompts go to the API.
 
 The [base prompt](agent/prompt.txt), [action and scoring prompts](agent/run.py), and [rating questions](scripts/study.py) are versioned. The runner stores each trial's prompts, model responses, screenshots, and actions performed under `agent/logs/<game>/<version>/`. It appends valid scores and evidence paths to [ai_scores.csv](data/ai_scores.csv). Practice runs go in `.build/ai-pilot/`. If a technical failure interrupts collection, correct the error and resume. Failed attempts get their own logs. Retain a valid scored session when the evaluator plays and gets stuck.
 
 ## 4. Analyze and export the report
+
+Use `python -m analysis.summarize --ai-only` to write the AI means and trial tables to `.build/ai-results.md` while human collection is in progress.
 
 ```sh
 python -m analysis.summarize --report

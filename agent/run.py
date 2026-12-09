@@ -2,20 +2,23 @@
 
 import argparse
 import json
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from uuid import uuid4
 
 from agent.api import DEFAULT_MODEL, ApiError, Evaluator, config
 from agent.browser import CONTROLS, VIEWPORT, GameBoard, launch_chromium, serve_games
 from scripts.study import (
-    AI_FIELDS, BUILD, GAMES, INPUT_LIMIT, LABELS, QUESTIONS, RATINGS, ROOT,
-    append_row, board_seed, game_path, read_rows,
+    AI_FIELDS, BUILD, GAMES, INPUT_LIMIT, LABELS, QUESTIONS, RATINGS, ROOT, SITE,
+    append_row, board_seed, build_fingerprint, fingerprint, game_path, read_rows,
 )
 
 
 SCORES = ROOT / "data/ai_scores.csv"
 LOGS = ROOT / "agent/logs"
 STRING = {"type": "string"}
+NAVIGATION_LIMIT = 24
+TOTAL_NAVIGATION_LIMIT = 80
 RATING_SCHEMA = {
     **{key: {"type": "integer", "minimum": 1, "maximum": 10} for key in RATINGS},
     "functionality_pro": STRING,
@@ -30,7 +33,7 @@ def save_log(path, record):
     temporary.replace(path)
 
 
-def play_trial(browser, evaluator, base, game, version, number, pilot):
+def play_trial(browser, evaluator, base, game, version, number, pilot, revisions):
     label = f"Trial {number}"
     attempt = uuid4().hex[:12]
     root = BUILD / "ai-pilot" if pilot else LOGS
@@ -48,6 +51,7 @@ def play_trial(browser, evaluator, base, game, version, number, pilot):
         "game": game, "version": version, "trial": label, "attempt": attempt,
         "pilot": pilot, "status": "running", "seed": seed, "route": route,
         "upstream_revision": game_config["revision"], "model_requested": evaluator.model,
+        **revisions,
         "reasoning_effort": "low", "viewport": VIEWPORT, "browser_version": browser.version,
         "started_at_utc": datetime.now(timezone.utc).isoformat(), "steps": [],
     }
@@ -60,10 +64,18 @@ def play_trial(browser, evaluator, base, game, version, number, pilot):
             (folder / "instructions.jpg").write_bytes(instructions)
         history = []
         count = 0
+        navigation = 0
+        since_input = 0
+        matches = 0
+        latest_frames = []
+        recent_match_frames = []
         stop = "input limit"
         while count < INPUT_LIMIT:
             if board.ended():
                 stop = "game ended"
+                break
+            if since_input >= NAVIGATION_LIMIT or navigation >= TOTAL_NAVIGATION_LIMIT:
+                stop = "navigation limit"
                 break
             batch = min(max_batch, INPUT_LIMIT - count)
             prompt = (
@@ -72,13 +84,15 @@ def play_trial(browser, evaluator, base, game, version, number, pilot):
                 "If you have tried at least four inputs and cannot find a way to progress, "
                 "describe the obstacle, set stuck to true, and give an empty actions list. "
                 "Otherwise set stuck to false.\n"
+                "The final image shows the current state. Any preceding images show instructions or earlier moments in this session.\n"
                 + "\n".join(history)
             )
             screenshot = board.capture()
             shot = f"step-{len(history) + 1:02}.jpg"
             (folder / shot).write_bytes(screenshot)
             use_instructions = instructions is not None and not history
-            images = [instructions, screenshot] if use_instructions else [screenshot]
+            image_names = (["instructions.jpg"] if use_instructions else []) + latest_frames + [shot]
+            images = [(folder / name).read_bytes() for name in image_names]
             response = evaluator.respond(prompt, images, {
                 "actions": {"type": "array", "items": {"type": "string", "enum": list(choices)}, "maxItems": batch},
                 "observation": STRING,
@@ -86,7 +100,7 @@ def play_trial(browser, evaluator, base, game, version, number, pilot):
             })
             answer = response["answer"]
             step = {
-                "prompt": prompt, "images": ["instructions.jpg", shot] if use_instructions else [shot],
+                "prompt": prompt, "images": image_names,
                 **response, "performed": [],
             }
             record["steps"].append(step)
@@ -98,10 +112,26 @@ def play_trial(browser, evaluator, base, game, version, number, pilot):
                 break
             if not actions or len(actions) > batch or any(action not in choices for action in actions):
                 raise ApiError("The evaluator did not choose valid gameplay inputs.")
-            performed = board.play(actions)
-            step["performed"] = performed
-            count += len(performed)
-            history.append(f"Observed: {answer['observation']} | Inputs then sent: {', '.join(performed)}")
+            result = board.play(
+                actions, INPUT_LIMIT - count,
+                min(NAVIGATION_LIMIT - since_input, TOTAL_NAVIGATION_LIMIT - navigation),
+            )
+            step.update(performed=result.performed, inputs=result.inputs, navigation=result.navigation)
+            count += result.inputs
+            navigation += result.navigation
+            since_input = result.navigation if result.inputs else since_input + result.navigation
+            matches += result.matches
+            latest_frames = []
+            for elapsed, frame in result.frames:
+                name = f"step-{len(history) + 1:02}-after-{elapsed:04}ms.jpg"
+                (folder / name).write_bytes(frame)
+                latest_frames.append(name)
+            if latest_frames:
+                recent_match_frames = latest_frames
+                step["after_action_images"] = latest_frames
+            history.append(
+                f"Observed: {answer['observation']} | Inputs then sent: {', '.join(result.performed)}"
+            )
             save_log(transcript, record)
         if not count:
             raise RuntimeError("No gameplay inputs reached the assigned game.")
@@ -111,12 +141,14 @@ def play_trial(browser, evaluator, base, game, version, number, pilot):
             f"{intro}\nPlay is over after {count} inputs. Stop reason: {stop}. "
             "Describe two concrete actions and what happened on screen. Rate the session using "
             "three whole numbers. Briefly give one functionality pro and one functionality con "
-            "or say none observed.\n"
+            "or say none observed. Describe only effects supported by the screenshots and action history. "
+            "If multiple images are included, the last one is the final screen.\n"
             + "\n".join(QUESTIONS) + "\n\n"
             + "\n".join(history)
         )
-        rating = evaluator.respond(prompt, [screenshot], RATING_SCHEMA)
-        record["rating_response"] = {"prompt": prompt, "images": ["final.jpg"], **rating}
+        image_names = recent_match_frames + ["final.jpg"]
+        rating = evaluator.respond(prompt, [(folder / name).read_bytes() for name in image_names], RATING_SCHEMA)
+        record["rating_response"] = {"prompt": prompt, "images": image_names, **rating}
         values = rating["answer"]
         if any(type(values[key]) is not int or not 1 <= values[key] <= 10 for key in RATINGS):
             raise ApiError("A rating was outside the 1–10 scale.")
@@ -126,7 +158,11 @@ def play_trial(browser, evaluator, base, game, version, number, pilot):
             "total": sum(values[key] for key in RATINGS),
             "evidence_path": str(transcript.relative_to(ROOT)),
         }
-        record.update(status="completed", inputs=count, stop=stop, score_row=row)
+        record.update(
+            status="completed", inputs=count, navigation_inputs=navigation,
+            successful_swaps=matches if game == "gem-match" else None,
+            stop=stop, score_row=row,
+        )
         save_log(transcript, record)
         return row
     except (Exception, KeyboardInterrupt) as exc:
@@ -149,15 +185,40 @@ def scored_schedule(count):
                 yield game, version, number
 
 
-def completed_trials(model):
+def current_revisions():
+    manifest = SITE / "study-build.json"
+    if not manifest.is_file():
+        raise RuntimeError("Build the revised games first with python -m scripts.prepare_games.")
+    build_revision = build_fingerprint()
+    if json.loads(manifest.read_text(encoding="utf-8"))["build_revision"] != build_revision:
+        raise RuntimeError("The game files differ from the build manifest. Rebuild before collecting scores.")
+    paths = [
+        ROOT / name for name in (
+            "agent/api.py", "agent/browser.py", "agent/prompt.txt", "agent/run.py",
+            "games/sources.json", "scripts/study.py",
+        )
+    ]
+    return {"build_revision": build_revision, "runner_revision": fingerprint(ROOT, paths)}
+
+
+def completed_trials(model, revisions):
     existing = read_rows(SCORES)
     seen = {(r["game"], r["version"], r["trial"]) for r in existing}
     if len(existing) != len(seen):
         raise RuntimeError("Duplicate rows in ai_scores.csv. Resolve those rows before resuming.")
+    for row in existing:
+        path = (ROOT / row["evidence_path"]).resolve()
+        if not path.is_relative_to(LOGS.resolve()) or not path.is_file():
+            raise RuntimeError(f"Missing AI evidence for {row['game']} {row['version']} {row['trial']}.")
+        record = json.loads(path.read_text(encoding="utf-8"))
+        if any(record.get(key) != value for key, value in revisions.items()):
+            raise RuntimeError("ai_scores.csv contains another game or runner revision. Use a new score file.")
     # Recover a completed trial if the process stopped between logging and CSV write.
     for path in sorted(LOGS.glob("*/*/*/transcript.json")):
         record = json.loads(path.read_text(encoding="utf-8"))
         if record["status"] != "completed":
+            continue
+        if any(record.get(key) != value for key, value in revisions.items()):
             continue
         if record["model_requested"] != model:
             raise RuntimeError("Use the same OPENAI_MODEL as the existing scored trials.")
@@ -169,14 +230,47 @@ def completed_trials(model):
     return seen
 
 
+def run_trials(pending, settings, evaluator, revisions, collect, workers):
+    from playwright.sync_api import sync_playwright
+
+    def run_one(task):
+        game, version, number = task
+        print(f"{game} · {version} · Trial {number}", flush=True)
+        with sync_playwright() as tools:
+            browser = launch_chromium(tools, settings["PLAYTEST_BROWSER"] or None)
+            try:
+                return play_trial(browser, evaluator, base, game, version, number, not collect, revisions)
+            finally:
+                browser.close()
+
+    with serve_games() as base, ThreadPoolExecutor(max_workers=workers) as pool:
+        # Only queue one group at a time so an API access error cannot start the entire experiment.
+        for start in range(0, len(pending), workers):
+            futures = [pool.submit(run_one, task) for task in pending[start:start + workers]]
+            failures = []
+            for future in futures:
+                try:
+                    row = future.result()
+                except Exception as error:
+                    failures.append(error)
+                    continue
+                if collect:
+                    append_row(SCORES, AI_FIELDS, row)
+                print(f"   {row['total']}/30 · {row['evidence_path']}", flush=True)
+            if failures:
+                raise failures[0]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--pilot", choices=GAMES, help="Run one billable practice trial outside the score CSV.")
+    mode.add_argument("--pilots", action="store_true", help="Run a practice trial on each of the eight builds.")
     mode.add_argument("--collect", action="store_true", help="Run the billable scored experiment.")
     parser.add_argument("--version", choices=LABELS, default="original", help="Pilot version.")
     parser.add_argument("--trials", default=5, type=int, help="Scored trial count per version per game.")
     parser.add_argument("--limit", type=int, help="Stop after this many new scored trials.")
+    parser.add_argument("--workers", type=int, choices=range(1, 5), default=1, help="Concurrent independent browser sessions.")
     args = parser.parse_args()
     if args.trials < 5 or (args.limit is not None and args.limit < 1):
         parser.error("Use at least five trials per version and a positive --limit.")
@@ -186,9 +280,12 @@ def main():
         raise RuntimeError("OPENAI_API_KEY is missing. Add it to the ignored project .env and retry.")
     model = settings["OPENAI_MODEL"] or DEFAULT_MODEL
     evaluator = Evaluator(key, model)
-    completed = completed_trials(model) if args.collect else set()
+    revisions = current_revisions()
+    completed = completed_trials(model, revisions) if args.collect else set()
     if args.pilot:
         pending = [(args.pilot, args.version, 1)]
+    elif args.pilots:
+        pending = list(scored_schedule(1))
     else:
         pending = [
             (game, version, number) for game, version, number in scored_schedule(args.trials)
@@ -198,20 +295,8 @@ def main():
         print("All requested trials are already recorded.")
         return
 
-    from playwright.sync_api import sync_playwright
-
     print(f"{len(pending)} new trial(s) using {model}.", flush=True)
-    with serve_games() as base, sync_playwright() as tools:
-        browser = launch_chromium(tools, settings["PLAYTEST_BROWSER"] or None)
-        try:
-            for game, version, number in pending:
-                print(f"{game} · {version} · Trial {number}", flush=True)
-                row = play_trial(browser, evaluator, base, game, version, number, bool(args.pilot))
-                if args.collect:
-                    append_row(SCORES, AI_FIELDS, row)
-                print(f"   {row['total']}/30 · {row['evidence_path']}", flush=True)
-        finally:
-            browser.close()
+    run_trials(pending, settings, evaluator, revisions, args.collect, args.workers)
 
 
 if __name__ == "__main__":

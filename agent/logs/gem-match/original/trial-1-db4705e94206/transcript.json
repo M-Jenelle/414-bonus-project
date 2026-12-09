@@ -1,0 +1,514 @@
+{
+  "game": "gem-match",
+  "version": "original",
+  "trial": "Trial 1",
+  "attempt": "db4705e94206",
+  "pilot": false,
+  "status": "completed",
+  "seed": 2093005099,
+  "route": "/revised/games/gem-match/a/?seed=2093005099",
+  "upstream_revision": "54013e77223fa7a2f426a1c08253382899630f0d",
+  "model_requested": "gpt-6-luna",
+  "build_revision": "69ae0417c1f0e16b05a0424cdca31939f7c876b22065bffedf3c1366f9c8b013",
+  "runner_revision": "f43340a070a34566309cec1748b9ff16ebdcf54ab2e7c156ba7da588c53f11bc",
+  "reasoning_effort": "low",
+  "viewport": {
+    "width": 960,
+    "height": 900
+  },
+  "browser_version": "153.0.8010.53",
+  "started_at_utc": "2026-12-09T04:39:50.468485+00:00",
+  "steps": [
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Gem Match. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nClick gems by row then column. The upper left gem is 11 and the lower right is 88.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty gem clicks, counting attempted swaps, or the end of the round, whichever comes first.\n\nInputs used 0 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\n",
+      "images": [
+        "step-01.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "36",
+          "37"
+        ],
+        "observation": "The board shows 20 moves and score 0. In row 3, two green gems are adjacent at columns 4–5, and I’m swapping the blue and green gems at columns 6–7 to try to complete the match.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0c3ce40d30edab06016b18db97554c87d08a161ea95895c0f6",
+      "usage": {
+        "input_tokens": 1467,
+        "input_tokens_details": {
+          "cache_write_tokens": 1464,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1464
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 443,
+        "output_tokens_details": {
+          "reasoning_tokens": 366
+        },
+        "total_tokens": 1910
+      },
+      "performed": [
+        "36",
+        "37"
+      ],
+      "inputs": 2,
+      "navigation": 0,
+      "after_action_images": [
+        "step-01-after-0131ms.jpg",
+        "step-01-after-0286ms.jpg",
+        "step-01-after-0542ms.jpg",
+        "step-01-after-0867ms.jpg"
+      ]
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Gem Match. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nClick gems by row then column. The upper left gem is 11 and the lower right is 88.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty gem clicks, counting attempted swaps, or the end of the round, whichever comes first.\n\nInputs used 2 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The board shows 20 moves and score 0. In row 3, two green gems are adjacent at columns 4–5, and I’m swapping the blue and green gems at columns 6–7 to try to complete the match. | Inputs then sent: 36, 37",
+      "images": [
+        "step-01-after-0131ms.jpg",
+        "step-01-after-0286ms.jpg",
+        "step-01-after-0542ms.jpg",
+        "step-01-after-0867ms.jpg",
+        "step-02.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "15",
+          "16"
+        ],
+        "observation": "The board showed 19 moves and score 30. I swapped the gems at row 1, columns 5 and 6; the yellow gems at row 1, columns 5–7 lined up for a match.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_014d135b9dde1455016b18db9d8e1087d09dd0d56ea7e83b42",
+      "usage": {
+        "input_tokens": 5709,
+        "input_tokens_details": {
+          "cache_write_tokens": 5706,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5706
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 300,
+        "output_tokens_details": {
+          "reasoning_tokens": 227
+        },
+        "total_tokens": 6009
+      },
+      "performed": [
+        "15",
+        "16"
+      ],
+      "inputs": 2,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Gem Match. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nClick gems by row then column. The upper left gem is 11 and the lower right is 88.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty gem clicks, counting attempted swaps, or the end of the round, whichever comes first.\n\nInputs used 4 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The board shows 20 moves and score 0. In row 3, two green gems are adjacent at columns 4–5, and I’m swapping the blue and green gems at columns 6–7 to try to complete the match. | Inputs then sent: 36, 37\nObserved: The board showed 19 moves and score 30. I swapped the gems at row 1, columns 5 and 6; the yellow gems at row 1, columns 5–7 lined up for a match. | Inputs then sent: 15, 16",
+      "images": [
+        "step-03.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "61",
+          "62"
+        ],
+        "observation": "I swapped the blue gem at row 6, column 1 with the green gem at row 6, column 2, aiming to line up three green gems in column 1.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0d876fea695a5a91016b18dba1833887d0a42501d9c199605a",
+      "usage": {
+        "input_tokens": 1588,
+        "input_tokens_details": {
+          "cache_write_tokens": 1585,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1585
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 646,
+        "output_tokens_details": {
+          "reasoning_tokens": 581
+        },
+        "total_tokens": 2234
+      },
+      "performed": [
+        "61",
+        "62"
+      ],
+      "inputs": 2,
+      "navigation": 0,
+      "after_action_images": [
+        "step-03-after-0131ms.jpg",
+        "step-03-after-0286ms.jpg",
+        "step-03-after-0542ms.jpg",
+        "step-03-after-0867ms.jpg"
+      ]
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Gem Match. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nClick gems by row then column. The upper left gem is 11 and the lower right is 88.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty gem clicks, counting attempted swaps, or the end of the round, whichever comes first.\n\nInputs used 6 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The board shows 20 moves and score 0. In row 3, two green gems are adjacent at columns 4–5, and I’m swapping the blue and green gems at columns 6–7 to try to complete the match. | Inputs then sent: 36, 37\nObserved: The board showed 19 moves and score 30. I swapped the gems at row 1, columns 5 and 6; the yellow gems at row 1, columns 5–7 lined up for a match. | Inputs then sent: 15, 16\nObserved: I swapped the blue gem at row 6, column 1 with the green gem at row 6, column 2, aiming to line up three green gems in column 1. | Inputs then sent: 61, 62",
+      "images": [
+        "step-03-after-0131ms.jpg",
+        "step-03-after-0286ms.jpg",
+        "step-03-after-0542ms.jpg",
+        "step-03-after-0867ms.jpg",
+        "step-04.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "23",
+          "33"
+        ],
+        "observation": "The board showed 18 moves and score 60. I swapped the orange gem at row 2, column 3 with the red gem below it, aiming to complete a row of three reds across columns 2–4.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0e27e0fafe2dd10b016b18dba85e5487d08f0ebfd6f7aa98bf",
+      "usage": {
+        "input_tokens": 5819,
+        "input_tokens_details": {
+          "cache_write_tokens": 5816,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5816
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 560,
+        "output_tokens_details": {
+          "reasoning_tokens": 487
+        },
+        "total_tokens": 6379
+      },
+      "performed": [
+        "23",
+        "33"
+      ],
+      "inputs": 2,
+      "navigation": 0,
+      "after_action_images": [
+        "step-04-after-0131ms.jpg",
+        "step-04-after-0286ms.jpg",
+        "step-04-after-0541ms.jpg",
+        "step-04-after-0866ms.jpg"
+      ]
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Gem Match. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nClick gems by row then column. The upper left gem is 11 and the lower right is 88.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty gem clicks, counting attempted swaps, or the end of the round, whichever comes first.\n\nInputs used 8 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The board shows 20 moves and score 0. In row 3, two green gems are adjacent at columns 4–5, and I’m swapping the blue and green gems at columns 6–7 to try to complete the match. | Inputs then sent: 36, 37\nObserved: The board showed 19 moves and score 30. I swapped the gems at row 1, columns 5 and 6; the yellow gems at row 1, columns 5–7 lined up for a match. | Inputs then sent: 15, 16\nObserved: I swapped the blue gem at row 6, column 1 with the green gem at row 6, column 2, aiming to line up three green gems in column 1. | Inputs then sent: 61, 62\nObserved: The board showed 18 moves and score 60. I swapped the orange gem at row 2, column 3 with the red gem below it, aiming to complete a row of three reds across columns 2–4. | Inputs then sent: 23, 33",
+      "images": [
+        "step-04-after-0131ms.jpg",
+        "step-04-after-0286ms.jpg",
+        "step-04-after-0541ms.jpg",
+        "step-04-after-0866ms.jpg",
+        "step-05.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "13",
+          "12"
+        ],
+        "observation": "The board shows 17 moves and a score of 240. I swapped row 1, columns 3 and 2 to line up three purple gems across columns 1–3.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0c203ae591d2630a016b18dbafd77487d0a2d4fcdb253d0d6d",
+      "usage": {
+        "input_tokens": 5878,
+        "input_tokens_details": {
+          "cache_write_tokens": 5875,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5875
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 472,
+        "output_tokens_details": {
+          "reasoning_tokens": 407
+        },
+        "total_tokens": 6350
+      },
+      "performed": [
+        "13",
+        "12"
+      ],
+      "inputs": 2,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Gem Match. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nClick gems by row then column. The upper left gem is 11 and the lower right is 88.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty gem clicks, counting attempted swaps, or the end of the round, whichever comes first.\n\nInputs used 10 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The board shows 20 moves and score 0. In row 3, two green gems are adjacent at columns 4–5, and I’m swapping the blue and green gems at columns 6–7 to try to complete the match. | Inputs then sent: 36, 37\nObserved: The board showed 19 moves and score 30. I swapped the gems at row 1, columns 5 and 6; the yellow gems at row 1, columns 5–7 lined up for a match. | Inputs then sent: 15, 16\nObserved: I swapped the blue gem at row 6, column 1 with the green gem at row 6, column 2, aiming to line up three green gems in column 1. | Inputs then sent: 61, 62\nObserved: The board showed 18 moves and score 60. I swapped the orange gem at row 2, column 3 with the red gem below it, aiming to complete a row of three reds across columns 2–4. | Inputs then sent: 23, 33\nObserved: The board shows 17 moves and a score of 240. I swapped row 1, columns 3 and 2 to line up three purple gems across columns 1–3. | Inputs then sent: 13, 12",
+      "images": [
+        "step-06.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "61",
+          "71"
+        ],
+        "observation": "The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the blue gem at row 6, column 1 with the purple gem below it at row 7, column 1, aiming to complete the two purple gems at row 7–8, column 1.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_00c630c916ae3d68016b18dbb56a9487d09d228649ed4452d2",
+      "usage": {
+        "input_tokens": 1749,
+        "input_tokens_details": {
+          "cache_write_tokens": 1746,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1746
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 416,
+        "output_tokens_details": {
+          "reasoning_tokens": 321
+        },
+        "total_tokens": 2165
+      },
+      "performed": [
+        "61",
+        "71"
+      ],
+      "inputs": 2,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Gem Match. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nClick gems by row then column. The upper left gem is 11 and the lower right is 88.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty gem clicks, counting attempted swaps, or the end of the round, whichever comes first.\n\nInputs used 12 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The board shows 20 moves and score 0. In row 3, two green gems are adjacent at columns 4–5, and I’m swapping the blue and green gems at columns 6–7 to try to complete the match. | Inputs then sent: 36, 37\nObserved: The board showed 19 moves and score 30. I swapped the gems at row 1, columns 5 and 6; the yellow gems at row 1, columns 5–7 lined up for a match. | Inputs then sent: 15, 16\nObserved: I swapped the blue gem at row 6, column 1 with the green gem at row 6, column 2, aiming to line up three green gems in column 1. | Inputs then sent: 61, 62\nObserved: The board showed 18 moves and score 60. I swapped the orange gem at row 2, column 3 with the red gem below it, aiming to complete a row of three reds across columns 2–4. | Inputs then sent: 23, 33\nObserved: The board shows 17 moves and a score of 240. I swapped row 1, columns 3 and 2 to line up three purple gems across columns 1–3. | Inputs then sent: 13, 12\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the blue gem at row 6, column 1 with the purple gem below it at row 7, column 1, aiming to complete the two purple gems at row 7–8, column 1. | Inputs then sent: 61, 71",
+      "images": [
+        "step-07.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "13",
+          "12"
+        ],
+        "observation": "The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the orange gem at row 1, column 3 with the purple gem at row 1, column 2, aiming to make three purple gems across row 1.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0bd2e40676017ea8016b18dbb95d8c87d0b1a98435cb5f8d49",
+      "usage": {
+        "input_tokens": 1830,
+        "input_tokens_details": {
+          "cache_write_tokens": 1827,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1827
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 788,
+        "output_tokens_details": {
+          "reasoning_tokens": 702
+        },
+        "total_tokens": 2618
+      },
+      "performed": [
+        "13",
+        "12"
+      ],
+      "inputs": 2,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Gem Match. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nClick gems by row then column. The upper left gem is 11 and the lower right is 88.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty gem clicks, counting attempted swaps, or the end of the round, whichever comes first.\n\nInputs used 14 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The board shows 20 moves and score 0. In row 3, two green gems are adjacent at columns 4–5, and I’m swapping the blue and green gems at columns 6–7 to try to complete the match. | Inputs then sent: 36, 37\nObserved: The board showed 19 moves and score 30. I swapped the gems at row 1, columns 5 and 6; the yellow gems at row 1, columns 5–7 lined up for a match. | Inputs then sent: 15, 16\nObserved: I swapped the blue gem at row 6, column 1 with the green gem at row 6, column 2, aiming to line up three green gems in column 1. | Inputs then sent: 61, 62\nObserved: The board showed 18 moves and score 60. I swapped the orange gem at row 2, column 3 with the red gem below it, aiming to complete a row of three reds across columns 2–4. | Inputs then sent: 23, 33\nObserved: The board shows 17 moves and a score of 240. I swapped row 1, columns 3 and 2 to line up three purple gems across columns 1–3. | Inputs then sent: 13, 12\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the blue gem at row 6, column 1 with the purple gem below it at row 7, column 1, aiming to complete the two purple gems at row 7–8, column 1. | Inputs then sent: 61, 71\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the orange gem at row 1, column 3 with the purple gem at row 1, column 2, aiming to make three purple gems across row 1. | Inputs then sent: 13, 12",
+      "images": [
+        "step-08.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "33",
+          "34"
+        ],
+        "observation": "The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the orange gem at row 3, column 3 with the green gem at row 3, column 4, aiming to make three greens across columns 2–4.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_06dc279ecf196c1b016b18dbc052ac87d0b444f03a1d2e8b0b",
+      "usage": {
+        "input_tokens": 1902,
+        "input_tokens_details": {
+          "cache_write_tokens": 1899,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1899
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 363,
+        "output_tokens_details": {
+          "reasoning_tokens": 276
+        },
+        "total_tokens": 2265
+      },
+      "performed": [
+        "33",
+        "34"
+      ],
+      "inputs": 2,
+      "navigation": 0,
+      "after_action_images": [
+        "step-08-after-0132ms.jpg",
+        "step-08-after-0287ms.jpg",
+        "step-08-after-0542ms.jpg",
+        "step-08-after-0866ms.jpg"
+      ]
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Gem Match. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nClick gems by row then column. The upper left gem is 11 and the lower right is 88.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty gem clicks, counting attempted swaps, or the end of the round, whichever comes first.\n\nInputs used 16 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The board shows 20 moves and score 0. In row 3, two green gems are adjacent at columns 4–5, and I’m swapping the blue and green gems at columns 6–7 to try to complete the match. | Inputs then sent: 36, 37\nObserved: The board showed 19 moves and score 30. I swapped the gems at row 1, columns 5 and 6; the yellow gems at row 1, columns 5–7 lined up for a match. | Inputs then sent: 15, 16\nObserved: I swapped the blue gem at row 6, column 1 with the green gem at row 6, column 2, aiming to line up three green gems in column 1. | Inputs then sent: 61, 62\nObserved: The board showed 18 moves and score 60. I swapped the orange gem at row 2, column 3 with the red gem below it, aiming to complete a row of three reds across columns 2–4. | Inputs then sent: 23, 33\nObserved: The board shows 17 moves and a score of 240. I swapped row 1, columns 3 and 2 to line up three purple gems across columns 1–3. | Inputs then sent: 13, 12\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the blue gem at row 6, column 1 with the purple gem below it at row 7, column 1, aiming to complete the two purple gems at row 7–8, column 1. | Inputs then sent: 61, 71\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the orange gem at row 1, column 3 with the purple gem at row 1, column 2, aiming to make three purple gems across row 1. | Inputs then sent: 13, 12\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the orange gem at row 3, column 3 with the green gem at row 3, column 4, aiming to make three greens across columns 2–4. | Inputs then sent: 33, 34",
+      "images": [
+        "step-08-after-0132ms.jpg",
+        "step-08-after-0287ms.jpg",
+        "step-08-after-0542ms.jpg",
+        "step-08-after-0866ms.jpg",
+        "step-09.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "65",
+          "66"
+        ],
+        "observation": "I swapped the yellow gem at row 6, column 5 with the blue gem at row 6, column 6, aiming to complete a vertical line of blue gems in column 5 with the two blues above.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0a6feed8a6247453016b18dbc67bd887d098f19b1ca53d9723",
+      "usage": {
+        "input_tokens": 6155,
+        "input_tokens_details": {
+          "cache_write_tokens": 6152,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6152
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 846,
+        "output_tokens_details": {
+          "reasoning_tokens": 774
+        },
+        "total_tokens": 7001
+      },
+      "performed": [
+        "65",
+        "66"
+      ],
+      "inputs": 2,
+      "navigation": 0,
+      "after_action_images": [
+        "step-09-after-0131ms.jpg",
+        "step-09-after-0286ms.jpg",
+        "step-09-after-0541ms.jpg",
+        "step-09-after-0866ms.jpg"
+      ]
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Gem Match. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nClick gems by row then column. The upper left gem is 11 and the lower right is 88.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty gem clicks, counting attempted swaps, or the end of the round, whichever comes first.\n\nInputs used 18 of 20. Choose one to 2 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: The board shows 20 moves and score 0. In row 3, two green gems are adjacent at columns 4–5, and I’m swapping the blue and green gems at columns 6–7 to try to complete the match. | Inputs then sent: 36, 37\nObserved: The board showed 19 moves and score 30. I swapped the gems at row 1, columns 5 and 6; the yellow gems at row 1, columns 5–7 lined up for a match. | Inputs then sent: 15, 16\nObserved: I swapped the blue gem at row 6, column 1 with the green gem at row 6, column 2, aiming to line up three green gems in column 1. | Inputs then sent: 61, 62\nObserved: The board showed 18 moves and score 60. I swapped the orange gem at row 2, column 3 with the red gem below it, aiming to complete a row of three reds across columns 2–4. | Inputs then sent: 23, 33\nObserved: The board shows 17 moves and a score of 240. I swapped row 1, columns 3 and 2 to line up three purple gems across columns 1–3. | Inputs then sent: 13, 12\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the blue gem at row 6, column 1 with the purple gem below it at row 7, column 1, aiming to complete the two purple gems at row 7–8, column 1. | Inputs then sent: 61, 71\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the orange gem at row 1, column 3 with the purple gem at row 1, column 2, aiming to make three purple gems across row 1. | Inputs then sent: 13, 12\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the orange gem at row 3, column 3 with the green gem at row 3, column 4, aiming to make three greens across columns 2–4. | Inputs then sent: 33, 34\nObserved: I swapped the yellow gem at row 6, column 5 with the blue gem at row 6, column 6, aiming to complete a vertical line of blue gems in column 5 with the two blues above. | Inputs then sent: 65, 66",
+      "images": [
+        "step-09-after-0131ms.jpg",
+        "step-09-after-0286ms.jpg",
+        "step-09-after-0541ms.jpg",
+        "step-09-after-0866ms.jpg",
+        "step-10.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "24",
+          "34"
+        ],
+        "observation": "I swapped the green gem at row 2, column 4 with the orange gem directly below it. This made a horizontal line of three green gems across row 3, columns 4–6; the board showed 15 moves and a score of 900 before the swap.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0e8da180dce7f3a1016b18dbced10087d08cc4d3433c739983",
+      "usage": {
+        "input_tokens": 6213,
+        "input_tokens_details": {
+          "cache_write_tokens": 6210,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6210
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 452,
+        "output_tokens_details": {
+          "reasoning_tokens": 368
+        },
+        "total_tokens": 6665
+      },
+      "performed": [
+        "24",
+        "34"
+      ],
+      "inputs": 2,
+      "navigation": 0,
+      "after_action_images": [
+        "step-10-after-0131ms.jpg",
+        "step-10-after-0287ms.jpg",
+        "step-10-after-0542ms.jpg",
+        "step-10-after-0866ms.jpg"
+      ]
+    }
+  ],
+  "rating_response": {
+    "prompt": "You are an independent player in a study of browser games. You are playing one session of Gem Match. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nClick gems by row then column. The upper left gem is 11 and the lower right is 88.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty gem clicks, counting attempted swaps, or the end of the round, whichever comes first.\n\nPlay is over after 20 inputs. Stop reason: input limit. Describe two concrete actions and what happened on screen. Rate the session using three whole numbers. Briefly give one functionality pro and one functionality con or say none observed. Describe only effects supported by the screenshots and action history. If multiple images are included, the last one is the final screen.\nHow engaging was this session? Rate from 1 (held little attention) to 10 (held attention throughout).\nHow well did the game function during play? Rate from 1 (very hard to operate) to 10 (worked clearly and reliably).\nIf you had more time now, how willing would you be to keep playing? Rate from 1 (would stop) to 10 (would definitely continue).\n\nObserved: The board shows 20 moves and score 0. In row 3, two green gems are adjacent at columns 4–5, and I’m swapping the blue and green gems at columns 6–7 to try to complete the match. | Inputs then sent: 36, 37\nObserved: The board showed 19 moves and score 30. I swapped the gems at row 1, columns 5 and 6; the yellow gems at row 1, columns 5–7 lined up for a match. | Inputs then sent: 15, 16\nObserved: I swapped the blue gem at row 6, column 1 with the green gem at row 6, column 2, aiming to line up three green gems in column 1. | Inputs then sent: 61, 62\nObserved: The board showed 18 moves and score 60. I swapped the orange gem at row 2, column 3 with the red gem below it, aiming to complete a row of three reds across columns 2–4. | Inputs then sent: 23, 33\nObserved: The board shows 17 moves and a score of 240. I swapped row 1, columns 3 and 2 to line up three purple gems across columns 1–3. | Inputs then sent: 13, 12\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the blue gem at row 6, column 1 with the purple gem below it at row 7, column 1, aiming to complete the two purple gems at row 7–8, column 1. | Inputs then sent: 61, 71\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the orange gem at row 1, column 3 with the purple gem at row 1, column 2, aiming to make three purple gems across row 1. | Inputs then sent: 13, 12\nObserved: The board still shows 17 moves, score 240, and “No match — try another swap.” I’m swapping the orange gem at row 3, column 3 with the green gem at row 3, column 4, aiming to make three greens across columns 2–4. | Inputs then sent: 33, 34\nObserved: I swapped the yellow gem at row 6, column 5 with the blue gem at row 6, column 6, aiming to complete a vertical line of blue gems in column 5 with the two blues above. | Inputs then sent: 65, 66\nObserved: I swapped the green gem at row 2, column 4 with the orange gem directly below it. This made a horizontal line of three green gems across row 3, columns 4–6; the board showed 15 moves and a score of 900 before the swap. | Inputs then sent: 24, 34",
+    "images": [
+      "step-10-after-0131ms.jpg",
+      "step-10-after-0287ms.jpg",
+      "step-10-after-0542ms.jpg",
+      "step-10-after-0866ms.jpg",
+      "final.jpg"
+    ],
+    "answer": {
+      "engagement": 7,
+      "functionality": 8,
+      "willingness": 7,
+      "functionality_pro": "The board clearly displayed the score and remaining moves; a successful swap triggered cascades and increased the score.",
+      "functionality_con": "Some attempted swaps were rejected with “No match — try another swap,” leaving the board and move count unchanged.",
+      "play_examples": [
+        "Swapped row 2, column 4 with row 3, column 4; the move count went from 15 to 14 and the score rose from 900 to 990, with a cascade message shown.",
+        "Swapped row 1, columns 3 and 2; the board showed “No match — try another swap,” and the score and move count remained at 240 and 17."
+      ]
+    },
+    "model": "gpt-6-luna",
+    "response_id": "resp_0bbe0d2f84e06a3d016b18dbd49b3087d0ba3172d92eb2d34f",
+    "usage": {
+      "input_tokens": 6252,
+      "input_tokens_details": {
+        "cache_write_tokens": 6249,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 6249
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 263,
+      "output_tokens_details": {
+        "reasoning_tokens": 96
+      },
+      "total_tokens": 6515
+    }
+  },
+  "inputs": 20,
+  "navigation_inputs": 0,
+  "successful_swaps": 6,
+  "stop": "input limit",
+  "score_row": {
+    "game": "gem-match",
+    "version": "original",
+    "trial": "Trial 1",
+    "engagement": 7,
+    "functionality": 8,
+    "willingness": 7,
+    "functionality_pro": "The board clearly displayed the score and remaining moves; a successful swap triggered cascades and increased the score.",
+    "functionality_con": "Some attempted swaps were rejected with “No match — try another swap,” leaving the board and move count unchanged.",
+    "total": 22,
+    "evidence_path": "agent/logs/gem-match/original/trial-1-db4705e94206/transcript.json"
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "game": "retroban",
+  "version": "original",
+  "trial": "Trial 2",
+  "attempt": "3f30faa53fc6",
+  "pilot": false,
+  "status": "completed",
+  "seed": 3617842125,
+  "route": "/revised/games/retroban/a/?seed=3617842125",
+  "upstream_revision": "4769498c5a939304983255149391743d5e8b68db",
+  "model_requested": "gpt-6-luna",
+  "build_revision": "69ae0417c1f0e16b05a0424cdca31939f7c876b22065bffedf3c1366f9c8b013",
+  "runner_revision": "f43340a070a34566309cec1748b9ff16ebdcf54ab2e7c156ba7da588c53f11bc",
+  "reasoning_effort": "low",
+  "viewport": {
+    "width": 960,
+    "height": 900
+  },
+  "browser_version": "153.0.8010.53",
+  "started_at_utc": "2026-12-09T04:46:38.001433+00:00",
+  "steps": [
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Retroban / Sokoban. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nUse Up, Down, Left, or Right for movement. Use Continue to click a dialogue's visible button and Help to open the game's help while on the board.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on Novoban level 1 or the level complete dialog, whichever comes first.\n\nInputs used 0 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\n",
+      "images": [
+        "step-01.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Continue"
+        ],
+        "observation": "A welcome dialog covers the board and shows a visible “Click to start” button. I’ll start the game to see level 1.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_007c98230d92a012016b18dd2ed77c87d081705e53c80f776b",
+      "usage": {
+        "input_tokens": 1366,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 63,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 1429
+      },
+      "performed": [
+        "Continue"
+      ],
+      "inputs": 0,
+      "navigation": 1
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Retroban / Sokoban. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nUse Up, Down, Left, or Right for movement. Use Continue to click a dialogue's visible button and Help to open the game's help while on the board.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on Novoban level 1 or the level complete dialog, whichever comes first.\n\nInputs used 0 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: A welcome dialog covers the board and shows a visible “Click to start” button. I’ll start the game to see level 1. | Inputs then sent: Continue",
+      "images": [
+        "step-02.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Left"
+        ],
+        "observation": "The welcome dialog is gone and level 1 is visible. The player is in the lower-right open area, with two crates and two green goal tiles elsewhere on the board; I’m moving left through the open space.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_049eda5153939537016b18dd303eb887d09971bd6906caec37",
+      "usage": {
+        "input_tokens": 1402,
+        "input_tokens_details": {
+          "cache_write_tokens": 1399,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1399
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 395,
+        "output_tokens_details": {
+          "reasoning_tokens": 326
+        },
+        "total_tokens": 1797
+      },
+      "performed": [
+        "Left"
+      ],
+      "inputs": 1,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Retroban / Sokoban. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nUse Up, Down, Left, or Right for movement. Use Continue to click a dialogue's visible button and Help to open the game's help while on the board.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on Novoban level 1 or the level complete dialog, whichever comes first.\n\nInputs used 1 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: A welcome dialog covers the board and shows a visible “Click to start” button. I’ll start the game to see level 1. | Inputs then sent: Continue\nObserved: The welcome dialog is gone and level 1 is visible. The player is in the lower-right open area, with two crates and two green goal tiles elsewhere on the board; I’m moving left through the open space. | Inputs then sent: Left",
+      "images": [
+        "step-03.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Right",
+          "Up",
+          "Up"
+        ],
+        "observation": "The player is in the lower central area beside a crate. I’m moving around the crate through the open space on its right; the wall above the player’s current column blocks a direct upward move.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0a097bdbcfb9715b016b18dd34100087d2b359cdd35f53f2e0",
+      "usage": {
+        "input_tokens": 1455,
+        "input_tokens_details": {
+          "cache_write_tokens": 1452,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1452
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 447,
+        "output_tokens_details": {
+          "reasoning_tokens": 378
+        },
+        "total_tokens": 1902
+      },
+      "performed": [
+        "Right",
+        "Up",
+        "Up"
+      ],
+      "inputs": 3,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Retroban / Sokoban. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nUse Up, Down, Left, or Right for movement. Use Continue to click a dialogue's visible button and Help to open the game's help while on the board.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on Novoban level 1 or the level complete dialog, whichever comes first.\n\nInputs used 4 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: A welcome dialog covers the board and shows a visible “Click to start” button. I’ll start the game to see level 1. | Inputs then sent: Continue\nObserved: The welcome dialog is gone and level 1 is visible. The player is in the lower-right open area, with two crates and two green goal tiles elsewhere on the board; I’m moving left through the open space. | Inputs then sent: Left\nObserved: The player is in the lower central area beside a crate. I’m moving around the crate through the open space on its right; the wall above the player’s current column blocks a direct upward move. | Inputs then sent: Right, Up, Up",
+      "images": [
+        "step-04.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Up",
+          "Up",
+          "Left",
+          "Up"
+        ],
+        "observation": "The player is below the two green goal tiles, with open floor above. I’m moving upward and then left through the open area to explore the board.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_05e579c9ce2e32d1016b18dd389bb887d08251d63409c3194a",
+      "usage": {
+        "input_tokens": 1508,
+        "input_tokens_details": {
+          "cache_write_tokens": 1505,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1505
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 241,
+        "output_tokens_details": {
+          "reasoning_tokens": 179
+        },
+        "total_tokens": 1749
+      },
+      "performed": [
+        "Up",
+        "Up",
+        "Left",
+        "Up"
+      ],
+      "inputs": 4,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Retroban / Sokoban. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nUse Up, Down, Left, or Right for movement. Use Continue to click a dialogue's visible button and Help to open the game's help while on the board.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on Novoban level 1 or the level complete dialog, whichever comes first.\n\nInputs used 8 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: A welcome dialog covers the board and shows a visible “Click to start” button. I’ll start the game to see level 1. | Inputs then sent: Continue\nObserved: The welcome dialog is gone and level 1 is visible. The player is in the lower-right open area, with two crates and two green goal tiles elsewhere on the board; I’m moving left through the open space. | Inputs then sent: Left\nObserved: The player is in the lower central area beside a crate. I’m moving around the crate through the open space on its right; the wall above the player’s current column blocks a direct upward move. | Inputs then sent: Right, Up, Up\nObserved: The player is below the two green goal tiles, with open floor above. I’m moving upward and then left through the open area to explore the board. | Inputs then sent: Up, Up, Left, Up",
+      "images": [
+        "step-05.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Right",
+          "Down"
+        ],
+        "observation": "The player is just left of the upper green goal tile, with open floor to the right; I’m moving onto the goal area.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0ad4a5844e364b04016b18dd3baa4887d2bca951f34161f857",
+      "usage": {
+        "input_tokens": 1554,
+        "input_tokens_details": {
+          "cache_write_tokens": 1551,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1551
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 292,
+        "output_tokens_details": {
+          "reasoning_tokens": 238
+        },
+        "total_tokens": 1846
+      },
+      "performed": [
+        "Right",
+        "Down"
+      ],
+      "inputs": 2,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Retroban / Sokoban. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nUse Up, Down, Left, or Right for movement. Use Continue to click a dialogue's visible button and Help to open the game's help while on the board.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on Novoban level 1 or the level complete dialog, whichever comes first.\n\nInputs used 10 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: A welcome dialog covers the board and shows a visible “Click to start” button. I’ll start the game to see level 1. | Inputs then sent: Continue\nObserved: The welcome dialog is gone and level 1 is visible. The player is in the lower-right open area, with two crates and two green goal tiles elsewhere on the board; I’m moving left through the open space. | Inputs then sent: Left\nObserved: The player is in the lower central area beside a crate. I’m moving around the crate through the open space on its right; the wall above the player’s current column blocks a direct upward move. | Inputs then sent: Right, Up, Up\nObserved: The player is below the two green goal tiles, with open floor above. I’m moving upward and then left through the open area to explore the board. | Inputs then sent: Up, Up, Left, Up\nObserved: The player is just left of the upper green goal tile, with open floor to the right; I’m moving onto the goal area. | Inputs then sent: Right, Down",
+      "images": [
+        "step-06.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Up",
+          "Left",
+          "Up",
+          "Right"
+        ],
+        "observation": "The player is below the upper green goal and the crates remain in the central and lower parts of the board. I’ll move through the open upper area to explore a route around the walls.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_0e23181b48b24036016b18dd3f1f5c87d1b0659941c30d8e02",
+      "usage": {
+        "input_tokens": 1592,
+        "input_tokens_details": {
+          "cache_write_tokens": 1589,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1589
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 552,
+        "output_tokens_details": {
+          "reasoning_tokens": 483
+        },
+        "total_tokens": 2144
+      },
+      "performed": [
+        "Up",
+        "Left",
+        "Up",
+        "Right"
+      ],
+      "inputs": 4,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Retroban / Sokoban. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nUse Up, Down, Left, or Right for movement. Use Continue to click a dialogue's visible button and Help to open the game's help while on the board.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on Novoban level 1 or the level complete dialog, whichever comes first.\n\nInputs used 14 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: A welcome dialog covers the board and shows a visible “Click to start” button. I’ll start the game to see level 1. | Inputs then sent: Continue\nObserved: The welcome dialog is gone and level 1 is visible. The player is in the lower-right open area, with two crates and two green goal tiles elsewhere on the board; I’m moving left through the open space. | Inputs then sent: Left\nObserved: The player is in the lower central area beside a crate. I’m moving around the crate through the open space on its right; the wall above the player’s current column blocks a direct upward move. | Inputs then sent: Right, Up, Up\nObserved: The player is below the two green goal tiles, with open floor above. I’m moving upward and then left through the open area to explore the board. | Inputs then sent: Up, Up, Left, Up\nObserved: The player is just left of the upper green goal tile, with open floor to the right; I’m moving onto the goal area. | Inputs then sent: Right, Down\nObserved: The player is below the upper green goal and the crates remain in the central and lower parts of the board. I’ll move through the open upper area to explore a route around the walls. | Inputs then sent: Up, Left, Up, Right",
+      "images": [
+        "step-07.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Down",
+          "Down"
+        ],
+        "observation": "The player is above the upper green goal with open floor directly below; I’m moving down toward it.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_04461de32fcd8232016b18dd43f80c87d1b7a051584f2a40d6",
+      "usage": {
+        "input_tokens": 1645,
+        "input_tokens_details": {
+          "cache_write_tokens": 1642,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1642
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 507,
+        "output_tokens_details": {
+          "reasoning_tokens": 459
+        },
+        "total_tokens": 2152
+      },
+      "performed": [
+        "Down",
+        "Down"
+      ],
+      "inputs": 2,
+      "navigation": 0
+    },
+    {
+      "prompt": "You are an independent player in a study of browser games. You are playing one session of Retroban / Sokoban. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nUse Up, Down, Left, or Right for movement. Use Continue to click a dialogue's visible button and Help to open the game's help while on the board.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on Novoban level 1 or the level complete dialog, whichever comes first.\n\nInputs used 16 of 20. Choose one to 4 new inputs and give a short observation of the current screen. If you have tried at least four inputs and cannot find a way to progress, describe the obstacle, set stuck to true, and give an empty actions list. Otherwise set stuck to false.\nThe final image shows the current state. Any preceding images show instructions or earlier moments in this session.\nObserved: A welcome dialog covers the board and shows a visible “Click to start” button. I’ll start the game to see level 1. | Inputs then sent: Continue\nObserved: The welcome dialog is gone and level 1 is visible. The player is in the lower-right open area, with two crates and two green goal tiles elsewhere on the board; I’m moving left through the open space. | Inputs then sent: Left\nObserved: The player is in the lower central area beside a crate. I’m moving around the crate through the open space on its right; the wall above the player’s current column blocks a direct upward move. | Inputs then sent: Right, Up, Up\nObserved: The player is below the two green goal tiles, with open floor above. I’m moving upward and then left through the open area to explore the board. | Inputs then sent: Up, Up, Left, Up\nObserved: The player is just left of the upper green goal tile, with open floor to the right; I’m moving onto the goal area. | Inputs then sent: Right, Down\nObserved: The player is below the upper green goal and the crates remain in the central and lower parts of the board. I’ll move through the open upper area to explore a route around the walls. | Inputs then sent: Up, Left, Up, Right\nObserved: The player is above the upper green goal with open floor directly below; I’m moving down toward it. | Inputs then sent: Down, Down",
+      "images": [
+        "step-08.jpg"
+      ],
+      "answer": {
+        "actions": [
+          "Up",
+          "Up",
+          "Left",
+          "Up"
+        ],
+        "observation": "The player was below the lower green goal with open floor above. I moved up twice onto that goal, then left and up to explore the adjacent open area.",
+        "stuck": false
+      },
+      "model": "gpt-6-luna",
+      "response_id": "resp_000be3ad4642e288016b18dd484bbc87d0907fdeaaaf8011f7",
+      "usage": {
+        "input_tokens": 1677,
+        "input_tokens_details": {
+          "cache_write_tokens": 1674,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1674
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 407,
+        "output_tokens_details": {
+          "reasoning_tokens": 344
+        },
+        "total_tokens": 2084
+      },
+      "performed": [
+        "Up",
+        "Up",
+        "Left",
+        "Up"
+      ],
+      "inputs": 4,
+      "navigation": 0
+    }
+  ],
+  "rating_response": {
+    "prompt": "You are an independent player in a study of browser games. You are playing one session of Retroban / Sokoban. Base each decision and rating on the game as you experienced it. The images are screenshots of the live game and the history describes only inputs from this session.\n\nUse Up, Down, Left, or Right for movement. Use Continue to click a dialogue's visible button and Help to open the game's help while on the board.\n\nTry to progress in the game using the listed controls and the directions visible on screen. Use regular play. Avoid resets, solution guides, autoplay, and undo. You may report being stuck only after attempting play and observing an obstacle. Describe the actual result of each action from the latest screenshots.\n\nStop rule for this game\nTwenty arrow key presses on Novoban level 1 or the level complete dialog, whichever comes first.\n\nPlay is over after 20 inputs. Stop reason: input limit. Describe two concrete actions and what happened on screen. Rate the session using three whole numbers. Briefly give one functionality pro and one functionality con or say none observed. Describe only effects supported by the screenshots and action history. If multiple images are included, the last one is the final screen.\nHow engaging was this session? Rate from 1 (held little attention) to 10 (held attention throughout).\nHow well did the game function during play? Rate from 1 (very hard to operate) to 10 (worked clearly and reliably).\nIf you had more time now, how willing would you be to keep playing? Rate from 1 (would stop) to 10 (would definitely continue).\n\nObserved: A welcome dialog covers the board and shows a visible “Click to start” button. I’ll start the game to see level 1. | Inputs then sent: Continue\nObserved: The welcome dialog is gone and level 1 is visible. The player is in the lower-right open area, with two crates and two green goal tiles elsewhere on the board; I’m moving left through the open space. | Inputs then sent: Left\nObserved: The player is in the lower central area beside a crate. I’m moving around the crate through the open space on its right; the wall above the player’s current column blocks a direct upward move. | Inputs then sent: Right, Up, Up\nObserved: The player is below the two green goal tiles, with open floor above. I’m moving upward and then left through the open area to explore the board. | Inputs then sent: Up, Up, Left, Up\nObserved: The player is just left of the upper green goal tile, with open floor to the right; I’m moving onto the goal area. | Inputs then sent: Right, Down\nObserved: The player is below the upper green goal and the crates remain in the central and lower parts of the board. I’ll move through the open upper area to explore a route around the walls. | Inputs then sent: Up, Left, Up, Right\nObserved: The player is above the upper green goal with open floor directly below; I’m moving down toward it. | Inputs then sent: Down, Down\nObserved: The player was below the lower green goal with open floor above. I moved up twice onto that goal, then left and up to explore the adjacent open area. | Inputs then sent: Up, Up, Left, Up",
+    "images": [
+      "final.jpg"
+    ],
+    "answer": {
+      "engagement": 5,
+      "functionality": 7,
+      "willingness": 5,
+      "functionality_pro": "Arrow-key movement worked reliably and the board updated as I moved.",
+      "functionality_con": "Walls restricted some routes, including a direct upward move in the lower area.",
+      "play_examples": [
+        "After moving Left, I was in the lower central area beside a crate.",
+        "After moving Right and then Up twice, I was below the two green goals; the final screen shows the player left of the upper goal, with both crates still off the goals."
+      ]
+    },
+    "model": "gpt-6-luna",
+    "response_id": "resp_0fd866f6f0a947d3016b18dd4cb70487d0b84d6331eda4914b",
+    "usage": {
+      "input_tokens": 1809,
+      "input_tokens_details": {
+        "cache_write_tokens": 1806,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1806
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 417,
+      "output_tokens_details": {
+        "reasoning_tokens": 297
+      },
+      "total_tokens": 2226
+    }
+  },
+  "inputs": 20,
+  "navigation_inputs": 1,
+  "successful_swaps": null,
+  "stop": "input limit",
+  "score_row": {
+    "game": "retroban",
+    "version": "original",
+    "trial": "Trial 2",
+    "engagement": 5,
+    "functionality": 7,
+    "willingness": 5,
+    "functionality_pro": "Arrow-key movement worked reliably and the board updated as I moved.",
+    "functionality_con": "Walls restricted some routes, including a direct upward move in the lower area.",
+    "total": 17,
+    "evidence_path": "agent/logs/retroban/original/trial-2-3f30faa53fc6/transcript.json"
+  }
+}

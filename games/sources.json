@@ -6,7 +6,7 @@
     "entry": "water-sort/index.html",
     "files": ["water-sort", "i18n.js", "LICENSE"],
     "ready": "#btn-start",
-    "limit": "Twenty tube clicks, counting attempted pours, or the clear screen, whichever comes first."
+    "limit": "Stop at 20 tube activations, puzzle completion, or if you get stuck. Count each tube click or Space press, including blocked attempts. Arrow navigation does not count."
   },
   "gem-match": {
     "name": "Gem Match",
