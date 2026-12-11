@@ -1,13 +1,13 @@
 ---
 title: AI Agents as Playtesters
 subtitle: STATS 414 Bonus Project
-author: "[First and last name]"
+author: Jenelle Moore
 geometry: margin=0.8in
 ---
 
 ## Game modifications
 
-Can an AI playtester identify the same preferred version as the participants? The study evaluates each game separately. The [repository README](https://github.com/M-Jenelle/414-bonus-project) identifies the exact upstream revisions and how to build both versions.
+I compared how six people and an AI agent rated the original and modified versions of four browser games. Build A is the original and Build B is the modified version. The source code and exact upstream revisions are in the [project repository](https://github.com/M-Jenelle/414-bonus-project).
 
 | Game | Original behavior | Change evaluated |
 | --- | --- | --- |
@@ -18,11 +18,11 @@ Can an AI playtester identify the same preferred version as the participants? Th
 
 ## Experimental procedure
 
-[Describe how the six participants were recruited and screened. Verify the order and exposure details below against the actual sessions.]
+Six volunteers each played both versions of all four games. For each game, I randomly assigned three to start with A and three to start with B. I gave each person eight links in their assigned order and recorded responses under IDs P01–P06. Both versions used the same starting seed within each person's game pair.
 
-The human protocol calls for the same six participants to play both versions of all four games. For each game, three assignments begin with the original and three begin with the modified version. Participants rate each build immediately after play. Both evaluator groups use the same three 1–10 ratings for engagement, functionality, and willingness to keep playing. The functionality response includes a pro and a con. The three ratings sum to a total out of 30.
+Participants were asked to rate each version before opening the next link. Both groups used three 1–10 ratings for engagement, functionality, and willingness to keep playing. I added the three ratings to get a total out of 30. I also asked what worked and what got in the way. I kept the feedback as entered, including numbers that some participants put in the comment fields.
 
-[Record actual exposure, devices, and deviations. The planned protocol allows at most 20 tile activations, gem clicks, or board arrow presses per version, depending on the game. For Water Sort, participants attempt the first pour with the keyboard. Within each human pair, the starting board seed is fixed. The builds start with fresh storage.]
+The intended limit was 20 tube selections in Water Sort, 20 gem clicks in Gem Match, and 20 arrow presses in 2048 and Retroban, with earlier stops for completion or getting stuck. Participants managed their own stopping points. P01 reported playing the original Retroban level for 92 moves. P06 reported running out of moves in both versions of Gem Match. I kept these ratings and recorded the deviations in the human scores file.
 
 The AI evaluator uses GPT-6 Luna through the OpenAI Responses API with low reasoning effort and Playwright at a 960 × 900 viewport. It starts each trial with fresh browser and model state. It makes play decisions from screenshots and the history of actions in that trial. Each trial records a separate starting seed. The saved logs include the exact prompts, screenshots, performed actions, model responses, and fingerprints of the game package and evaluation code.
 
@@ -36,11 +36,14 @@ Raw ratings are available in the repository's [human scores](https://github.com/
 
 ## Human–AI comparison
 
-- **Water Sort.** [Compare the preference and size of the effect. Use a gameplay observation to explain the result.]
-- **Gem Match.** [Compare the preference and size of the effect. Consider which sessions had successful matches and whether the animation clarified the board change.]
-- **2048.** [Compare preference and effect size. Consider whether players noticed the highest tile and whether it influenced where they moved.]
-- **Retroban.** [Compare preference and effect size. Consider whether the slides helped players understand blocked pushes and how far testers played.]
+**Water Sort.** The human means tied at 25.67. The AI rated B two points higher, with the biggest difference in functionality. P06 was unsure how to cancel a tube selection in B. The keyboard marker helps show where the next input will go, but the comment shows that choosing and canceling a source can still be confusing.
+
+**Gem Match.** All six people rated B higher, by an average of 8.83 points. P01 said the instant board changes in A took extra effort to follow. P06 found it easier to see which gems were removed in B. The AI rated A 0.80 points higher. The humans got a clearer view of the motion, while the AI saw a series of frames. That may help explain why the model's ratings were much closer.
+
+**2048.** Four people tied the versions and two rated B one point higher. P06 found the outline useful for spotting the largest tile. P01 felt the tile colors already communicated that. The AI means were only 0.20 points apart, with A slightly higher. Both groups gave the two versions similar scores.
+
+**Retroban.** Both group averages were higher for A, by 1.83 points for humans and 0.60 points for the AI. Three people still gave B a higher total. P06 found the opening instructions helpful, while P01 felt they made the puzzle sound more complicated. P01 also played A longer than planned and solved the level, so time spent with the game may have influenced that rating.
 
 ## Limitations
 
-[Discuss the six-person sample, learning across two visits, the short play budget, and why repeated use of one model describes variability for that evaluator. The AI sees a sample of frames during Gem Match’s animation, while humans see continuous motion. The game updates the score and status text after the cascade resolves, so a prior message can remain on screen during an animation. Some Water Sort responses described numbered tube clicks as key presses. Use the browser action log when interpreting those comments.]
+The human sample is small, and each person could learn a game's rules or board on their first play. Splitting the first version 3/3 helps balance that effect. The play limits were short and self-managed, so some experiences were longer than others. The AI trials show how one model rated these games with screenshots. It saw sampled frames in Gem Match, where the prior status message can remain until the animation finishes. It also sometimes called numbered Water Sort clicks key presses. The browser logs show the actual inputs. These differences matter when interpreting the ratings.
